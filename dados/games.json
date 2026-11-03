@@ -948,5 +948,24 @@
     "adicionadoEm": "2026-11-03",
     "sha256": "7797199fda959f8c9ba833eb10067fac12185fbde758d5b496b7a257a2998096",
     "bytes": 4194304
+  },
+  {
+    "id": "gba-019",
+    "nome": "Medabots: Metabee PT-BR",
+    "console": "Game Boy Advance",
+    "ano": "",
+    "genero": "RPG",
+    "desenvolvedora": "",
+    "descricao": "Medabots: versão Metabee para Game Boy Advance, traduzida para português brasileiro.",
+    "destaque": false,
+    "core": "gba",
+    "rom": "jogos/gba/jogo-019/rom/jogo.gba",
+    "capa": "jogos/gba/jogo-019/imagens/capa.png",
+    "banner": "jogos/gba/jogo-019/imagens/capa.png",
+    "logo": "",
+    "ordem": 51,
+    "adicionadoEm": "2026-11-03",
+    "sha256": "ebbbfc654763fed4135cea88087945adff986d3e2f8cff0cc9a1195c50301667",
+    "bytes": 16777216
   }
 ]
