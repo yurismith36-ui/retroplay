@@ -929,5 +929,24 @@
     "adicionadoEm": "2026-10-23",
     "sha256": "d09ca5adaee65cfd686742482bc55b1a3ce9bc5ebed61f24c5631555151a7fc7",
     "bytes": 1048576
+  },
+  {
+    "id": "snes-033",
+    "nome": "Street Chaves 2",
+    "console": "SNES",
+    "ano": "",
+    "genero": "Luta",
+    "desenvolvedora": "",
+    "descricao": "Lutas com personagens da turma do Chaves em uma versão modificada para Super Nintendo.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-33/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-33/imagens/capa.png",
+    "banner": "jogos/snes/jogo-33/imagens/capa.png",
+    "logo": "jogos/snes/jogo-33/imagens/capa.png",
+    "ordem": 50,
+    "adicionadoEm": "2026-11-03",
+    "sha256": "7797199fda959f8c9ba833eb10067fac12185fbde758d5b496b7a257a2998096",
+    "bytes": 4194304
   }
 ]
