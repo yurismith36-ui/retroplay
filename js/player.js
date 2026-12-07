@@ -86,6 +86,26 @@ async function downloadRomInChunks(game, url) {
   return new File(parts, fileName, { type: "application/octet-stream" });
 }
 
+// Opções do núcleo enviadas ao EmulatorJS. Um jogo pode trazer as suas em "opcoes" no games.json.
+// Modo desempenho do N64: resolução interna nativa (4x menos pixels que o padrão)
+// e efeitos gráficos pesados desligados, para aliviar a placa de vídeo do celular.
+const N64_PERFORMANCE_OPTIONS = {
+  "mupen64plus-43screensize": "320x240",
+  "mupen64plus-FrameDuping": "True",
+  "mupen64plus-EnableLegacyBlending": "True",
+  "mupen64plus-EnableFragmentDepthWrite": "False",
+  "mupen64plus-EnableLODEmulation": "False"
+};
+
+const GAME_CORE_OPTIONS = {
+  "n64-003": N64_PERFORMANCE_OPTIONS
+};
+
+function buildCoreOptions(game) {
+  const options = { ...(GAME_CORE_OPTIONS[game.id] || {}), ...(game.opcoes || {}) };
+  return Object.keys(options).length ? options : null;
+}
+
 function numericGameId(text) {
   let hash = 0;
   for (let index = 0; index < text.length; index += 1) {
@@ -334,6 +354,9 @@ async function startPlayer() {
     const isN64Game = String(game.core || '').toLowerCase() === 'n64'
       || String(game.console || '').toLowerCase().includes('nintendo 64');
     window.EJS_fixedSaveInterval = isN64Game ? 86400000 : 10000;
+
+    const coreOptions = buildCoreOptions(game);
+    if (coreOptions) window.EJS_defaultOptions = coreOptions;
 
     // Cloud 3.1: N64 sem autosave periódico; salva somente ao sair.
     await window.RetroPlayAutoSave?.prepare(game);
