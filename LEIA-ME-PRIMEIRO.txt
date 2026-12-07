@@ -1,36 +1,40 @@
-PACOTE RETROPLAY — DER TIGER
+PACOTE RETROPLAY — THE LEGEND OF ZELDA: MAJORA'S MASK
 
-Este pacote foi preparado no padrão do RetroPlay.
+Jogo preparado para o catálogo do RetroPlay.
 
-IMPORTANTE
-- O jogo usa ID próprio:
-  der-tiger-battle-city-2p
-- A pasta é própria:
-  jogos/nes/der-tiger-battle-city-2p
-- Isso evita conflito com outros jogos já existentes no site.
+IDENTIFICAÇÃO
+- Nome no site: The Legend of Zelda: Majora's Mask
+- Console: N64
+- Core do EmulatorJS: n64
+- ID exclusivo: zelda-majoras-mask-n64
+- Região indicada pelo arquivo enviado: USA
 
-ARQUIVOS INCLUÍDOS
-- jogos/nes/der-tiger-battle-city-2p/rom/der-tiger-battle-city-2p.nes
-- jogos/nes/der-tiger-battle-city-2p/capa/der-tiger-battle-city-2p.png
+ARQUIVOS
+- jogos/n64/zelda-majoras-mask-n64/rom/zelda-majoras-mask.z64
+- jogos/n64/zelda-majoras-mask-n64/capa/zelda-majoras-mask.jpeg
 - ENTRADA-DO-JOGO.json
 - VERIFICACAO.txt
 
-COMO ADICIONAR AO RETROPLAY
-
+COMO ADICIONAR SEM SUBSTITUIR OUTROS JOGOS
 1. Extraia este ZIP.
-2. Envie a pasta "jogos" para a raiz do seu repositório RetroPlay.
-3. Abra o arquivo do seu site:
-   dados/games.json
-4. Abra o arquivo deste pacote:
-   ENTRADA-DO-JOGO.json
-5. Copie o objeto completo e cole dentro da lista do games.json.
-6. Salve o arquivo.
-7. Faça o commit / upload no GitHub.
-8. Aguarde a publicação do GitHub Pages.
+2. Envie a pasta "jogos" para a raiz do repositório RetroPlay.
+3. Abra o arquivo existente "dados/games.json".
+4. Abra "ENTRADA-DO-JOGO.json" deste pacote.
+5. Copie o objeto JSON completo.
+6. Cole o objeto como um novo item dentro da lista de dados/games.json.
+   Se já houver itens, coloque uma vírgula entre o item anterior e este novo.
+7. Não apague nem substitua nenhum jogo existente.
+8. Salve/commit e aguarde a publicação do GitHub Pages.
 
-DADOS DA ROM
-- Tamanho: 24592 bytes
-- SHA-256: a869aead5b6957fc62002ff9636e048cc34baf0100d629b07dc51aa18f220c0c
+VALIDAÇÃO DA ROM
+- Cabeçalho N64 big-endian: 80371240
+- Título interno: ZELDA MAJORA'S MASK
+- Código interno: NZSE
+- Tamanho: 33,554,432 bytes
+- SHA-256: efb1365b3ae362604514c0f9a1a2d11f5dc8688ba5be660a37debf5e3be43f2b
 
-NOME EXIBIDO NO SITE
-- Der Tiger
+CAPA
+- Arquivo de origem: Legend of Zelda, The_ Majora's Mask/image.jpeg
+- Formato: JPEG
+- Dimensões: 256 x 187 pixels
+- A imagem foi mantida sem recorte nem conversão.

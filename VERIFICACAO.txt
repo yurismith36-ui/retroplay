@@ -1,5 +1,14 @@
-ID: der-tiger-battle-city-2p
-ROM: jogos/nes/der-tiger-battle-city-2p/rom/der-tiger-battle-city-2p.nes
-CAPA: jogos/nes/der-tiger-battle-city-2p/capa/der-tiger-battle-city-2p.png
-BYTES: 24592
-SHA-256: a869aead5b6957fc62002ff9636e048cc34baf0100d629b07dc51aa18f220c0c
+VERIFICACAO — RETROPLAY
+
+ID: zelda-majoras-mask-n64
+CONSOLE: N64
+CORE: n64
+ROM: jogos/n64/zelda-majoras-mask-n64/rom/zelda-majoras-mask.z64
+CAPA: jogos/n64/zelda-majoras-mask-n64/capa/zelda-majoras-mask.jpeg
+ROM_BYTES: 33554432
+ROM_SHA256: efb1365b3ae362604514c0f9a1a2d11f5dc8688ba5be660a37debf5e3be43f2b
+N64_MAGIC: 80371240
+INTERNAL_TITLE: ZELDA MAJORA'S MASK
+GAME_CODE: NZSE
+COVER_FORMAT: JPEG
+COVER_DIMENSIONS: 256x187
