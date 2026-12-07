@@ -1004,7 +1004,8 @@
     "ordem": 53,
     "adicionadoEm": "2026-12-07",
     "sha256": "8b325cbc3b5eee257b906f11b0a0bced2925c503293e9f242ca0492f23804df8",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-035",
@@ -1023,7 +1024,8 @@
     "ordem": 54,
     "adicionadoEm": "2026-12-07",
     "sha256": "a919acd1511f2880e58912be11bce7ab9a4d5aaa8b351f86669d2958bbbc8920",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "snes-036",
@@ -1042,7 +1044,8 @@
     "ordem": 55,
     "adicionadoEm": "2026-12-07",
     "sha256": "7b61cfed57c716f1829319aa28e483ebb540f31123bd1b934ae6c3780a9a84aa",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "gbc-005",
@@ -1061,7 +1064,8 @@
     "ordem": 56,
     "adicionadoEm": "2026-12-07",
     "sha256": "0d608db175dd8ba22780be5df5fc17bf135876f6964f58ee141e4f8d81c62947",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "gbc-006",
@@ -1080,7 +1084,8 @@
     "ordem": 57,
     "adicionadoEm": "2026-12-07",
     "sha256": "f13575af6bf87003c3eef8c2cab67a49ca6b02aa23ff6a31a38beb96d6eb1795",
-    "bytes": 32768
+    "bytes": 32768,
+    "homebrew": true
   },
   {
     "id": "gbc-007",
@@ -1099,7 +1104,8 @@
     "ordem": 58,
     "adicionadoEm": "2026-12-07",
     "sha256": "67e784ed61846bc84bfe9f45b9da343371eec6b896ed1b945b64c0aec7aa735b",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "gbc-008",
@@ -1118,7 +1124,8 @@
     "ordem": 59,
     "adicionadoEm": "2026-12-07",
     "sha256": "f93a27e8b6272771bbba96105a2754f27ffc3f8317d71c063bdbd60dd0d74527",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "gba-020",
@@ -1137,7 +1144,8 @@
     "ordem": 60,
     "adicionadoEm": "2026-12-07",
     "sha256": "e5e7b124407d97cb1268b3bde4239bd2f018e133b1cb7990a635fc01937e78f6",
-    "bytes": 4194304
+    "bytes": 4194304,
+    "homebrew": true
   },
   {
     "id": "gba-021",
@@ -1156,7 +1164,8 @@
     "ordem": 61,
     "adicionadoEm": "2026-12-07",
     "sha256": "d0a62b6457b0d6fab383c417dca7ce9bcb9e239ced4c047e5fcbd1e010844caf",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "gba-022",
@@ -1175,7 +1184,8 @@
     "ordem": 62,
     "adicionadoEm": "2026-12-07",
     "sha256": "1446735f17c00d4a2d369160e7716a0c66ea9ea292f89fdf998783682a044044",
-    "bytes": 24693968
+    "bytes": 24693968,
+    "homebrew": true
   },
   {
     "id": "gba-023",
@@ -1194,7 +1204,8 @@
     "ordem": 63,
     "adicionadoEm": "2026-12-07",
     "sha256": "77d180e4d4668256e7af39403d107ff522bdaa0ede27a206772ac05d5b36a066",
-    "bytes": 2097152
+    "bytes": 2097152,
+    "homebrew": true
   },
   {
     "id": "gba-024",
@@ -1213,7 +1224,8 @@
     "ordem": 64,
     "adicionadoEm": "2026-12-07",
     "sha256": "2a4986bdf6bd65601f1ae08f471d0aafc3e23d57f594162f77f351a1150e43eb",
-    "bytes": 33506864
+    "bytes": 33506864,
+    "homebrew": true
   },
   {
     "id": "gba-025",
@@ -1232,7 +1244,8 @@
     "ordem": 65,
     "adicionadoEm": "2026-12-07",
     "sha256": "9522f3e7a89640616c5397cf259785a85839692df9099a6caf73cc8a422a80ec",
-    "bytes": 827676
+    "bytes": 827676,
+    "homebrew": true
   },
   {
     "id": "gba-026",
@@ -1251,7 +1264,8 @@
     "ordem": 66,
     "adicionadoEm": "2026-12-07",
     "sha256": "cfd07990e0fa05611fb36b3230d68cea4b65ae11482e822b5b6f97a32a8b88b0",
-    "bytes": 4272776
+    "bytes": 4272776,
+    "homebrew": true
   },
   {
     "id": "gba-027",
@@ -1270,7 +1284,8 @@
     "ordem": 67,
     "adicionadoEm": "2026-12-07",
     "sha256": "ce45d4624c385bf2aa4545aee8613cfff5f4b1f3879a0c704dfc5e349f64798d",
-    "bytes": 1710503
+    "bytes": 1710503,
+    "homebrew": true
   },
   {
     "id": "gba-028",
@@ -1289,7 +1304,8 @@
     "ordem": 68,
     "adicionadoEm": "2026-12-07",
     "sha256": "c94413b46c45af5d4ba050f69a53db0df7a4bd5f58b13e347f64f8eed03cff7a",
-    "bytes": 1925124
+    "bytes": 1925124,
+    "homebrew": true
   },
   {
     "id": "gba-029",
@@ -1308,7 +1324,8 @@
     "ordem": 69,
     "adicionadoEm": "2026-12-07",
     "sha256": "440759f57cde56652713421c1d537c9742363981fe5a3190960962a46f6f8132",
-    "bytes": 51716
+    "bytes": 51716,
+    "homebrew": true
   },
   {
     "id": "gba-030",
@@ -1327,7 +1344,8 @@
     "ordem": 70,
     "adicionadoEm": "2026-12-07",
     "sha256": "646c2a5d3405c82c7f165bfdff99e3ffd372b02f861017da9ec1f623cdfb3edc",
-    "bytes": 8388608
+    "bytes": 8388608,
+    "homebrew": true
   },
   {
     "id": "gba-031",
@@ -1346,7 +1364,8 @@
     "ordem": 71,
     "adicionadoEm": "2026-12-07",
     "sha256": "46c93cb965cff4f7f7f099f9ddacae24de44d80d9feb8a6a6f34a5d838627ebb",
-    "bytes": 286640
+    "bytes": 286640,
+    "homebrew": true
   },
   {
     "id": "gba-032",
@@ -1365,7 +1384,8 @@
     "ordem": 72,
     "adicionadoEm": "2026-12-07",
     "sha256": "49b2a0a6e59e499990f5bb04a64a6501044f31020550d2037bb35f0c71a5c754",
-    "bytes": 11673116
+    "bytes": 11673116,
+    "homebrew": true
   },
   {
     "id": "gba-033",
@@ -1384,7 +1404,8 @@
     "ordem": 73,
     "adicionadoEm": "2026-12-07",
     "sha256": "c8270aa22b1eefe2f75a03faeb0040378745c03a458ccc52129512bac81356cd",
-    "bytes": 342804
+    "bytes": 342804,
+    "homebrew": true
   },
   {
     "id": "gba-034",
@@ -1403,7 +1424,8 @@
     "ordem": 74,
     "adicionadoEm": "2026-12-07",
     "sha256": "08c624f682dd4d42e94ee0df4845fbb493f926ccfc4dbc09b1d232162f1031f1",
-    "bytes": 30006242
+    "bytes": 30006242,
+    "homebrew": true
   },
   {
     "id": "gba-035",
@@ -1422,7 +1444,8 @@
     "ordem": 75,
     "adicionadoEm": "2026-12-07",
     "sha256": "7e4936bb37d7d89c35b033c25adb01081d57d0c9c96b6e9ae1f06624cc8354da",
-    "bytes": 1399056
+    "bytes": 1399056,
+    "homebrew": true
   },
   {
     "id": "gba-036",
@@ -1441,7 +1464,8 @@
     "ordem": 76,
     "adicionadoEm": "2026-12-07",
     "sha256": "e794ae4d8fc2ea5b2cb0ce1d5abac7f8f1e3b74c0855ede0baf2c714394a3823",
-    "bytes": 3889132
+    "bytes": 3889132,
+    "homebrew": true
   },
   {
     "id": "gba-037",
@@ -1460,7 +1484,8 @@
     "ordem": 77,
     "adicionadoEm": "2026-12-07",
     "sha256": "1515b517a7ad8ce3f45c135f92339dd0c6fc2e5ed7c8bf00a52b9becf4e4ce65",
-    "bytes": 2136888
+    "bytes": 2136888,
+    "homebrew": true
   },
   {
     "id": "gba-038",
@@ -1479,7 +1504,8 @@
     "ordem": 78,
     "adicionadoEm": "2026-12-07",
     "sha256": "b075f41a0f6bfe19ff83cdea04b920a25c83ae97df0d144e31072784e2b1be9b",
-    "bytes": 260716
+    "bytes": 260716,
+    "homebrew": true
   },
   {
     "id": "gba-039",
@@ -1498,7 +1524,8 @@
     "ordem": 79,
     "adicionadoEm": "2026-12-07",
     "sha256": "0ceb52d68c9c32f85dd3269fc2501c5e9329d8398c3a7164fc3e142987dffd14",
-    "bytes": 60604
+    "bytes": 60604,
+    "homebrew": true
   },
   {
     "id": "gba-040",
@@ -1517,7 +1544,8 @@
     "ordem": 80,
     "adicionadoEm": "2026-12-07",
     "sha256": "3c5071d6b934dec1be68ccd3417932e1b3e4c59f2d590eae659894b41275c5b8",
-    "bytes": 2237156
+    "bytes": 2237156,
+    "homebrew": true
   },
   {
     "id": "gba-041",
@@ -1536,7 +1564,8 @@
     "ordem": 81,
     "adicionadoEm": "2026-12-07",
     "sha256": "4ad50e3694eafe3fffec68eb21777c9f8d6a4358ff3e0a087bd3800065576c1e",
-    "bytes": 2338700
+    "bytes": 2338700,
+    "homebrew": true
   },
   {
     "id": "gba-042",
@@ -1555,7 +1584,8 @@
     "ordem": 82,
     "adicionadoEm": "2026-12-07",
     "sha256": "b49a836b372f16c3be4b48cdbac9d5e4582829ca4a834d086979dde03be3ad33",
-    "bytes": 366792
+    "bytes": 366792,
+    "homebrew": true
   },
   {
     "id": "gba-043",
@@ -1574,7 +1604,8 @@
     "ordem": 83,
     "adicionadoEm": "2026-12-07",
     "sha256": "1235995dc3c19d216ff552dbf15241542516a85a588b2e4fb9d3e7037f4ee088",
-    "bytes": 5281044
+    "bytes": 5281044,
+    "homebrew": true
   },
   {
     "id": "gbc-009",
@@ -1593,7 +1624,8 @@
     "ordem": 84,
     "adicionadoEm": "2026-12-07",
     "sha256": "86922a48308031d5ca7e79cecbfbe3b4d41c8f094e0c2a5f90b6ced362d708f8",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "gbc-010",
@@ -1612,7 +1644,8 @@
     "ordem": 85,
     "adicionadoEm": "2026-12-07",
     "sha256": "bd133d953b54a86b75464e766ba767182758b1eb14399b8b0aac22ff16d3ee5a",
-    "bytes": 32768
+    "bytes": 32768,
+    "homebrew": true
   },
   {
     "id": "gbc-011",
@@ -1631,7 +1664,8 @@
     "ordem": 86,
     "adicionadoEm": "2026-12-07",
     "sha256": "d13633dc4e32875dd0fe2b23cbdb6045d3b58732f04eb128db74819701c1a22e",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "gbc-012",
@@ -1650,7 +1684,8 @@
     "ordem": 87,
     "adicionadoEm": "2026-12-07",
     "sha256": "a92919a1e0d78683f0a245de55d3fc1a0fc07df74a758084ab2e552cb3bc115c",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "gbc-013",
@@ -1669,7 +1704,8 @@
     "ordem": 88,
     "adicionadoEm": "2026-12-07",
     "sha256": "7784d2e829ece4c6da154701051c1881f49c9c069667f7b6a65e666849750e81",
-    "bytes": 32768
+    "bytes": 32768,
+    "homebrew": true
   },
   {
     "id": "gbc-014",
@@ -1688,7 +1724,8 @@
     "ordem": 89,
     "adicionadoEm": "2026-12-07",
     "sha256": "fc5b3c68dc9a8685eabe3dc69f937a0e703a236821b3d710bc60c797a85957e4",
-    "bytes": 32768
+    "bytes": 32768,
+    "homebrew": true
   },
   {
     "id": "gbc-015",
@@ -1707,7 +1744,8 @@
     "ordem": 90,
     "adicionadoEm": "2026-12-07",
     "sha256": "96ed044ab6bb97683bd4369a749e8f07679feb1b02decb92f14e9b79afc6b82c",
-    "bytes": 1048576
+    "bytes": 1048576,
+    "homebrew": true
   },
   {
     "id": "gbc-016",
@@ -1726,7 +1764,8 @@
     "ordem": 91,
     "adicionadoEm": "2026-12-07",
     "sha256": "b0a2efc53c9d1770e75cbdbb410e96fdf2bc6ea049249ea269bc1da0f4d92f8a",
-    "bytes": 524288
+    "bytes": 524288,
+    "homebrew": true
   },
   {
     "id": "gbc-017",
@@ -1745,7 +1784,8 @@
     "ordem": 92,
     "adicionadoEm": "2026-12-07",
     "sha256": "eda9b4caa0bddf091f4ea78254abbea7c3dcd384fb472752221620cd09f56d6a",
-    "bytes": 32768
+    "bytes": 32768,
+    "homebrew": true
   },
   {
     "id": "gbc-018",
@@ -1764,7 +1804,8 @@
     "ordem": 93,
     "adicionadoEm": "2026-12-07",
     "sha256": "4711b5cdaf3da8fb20b6296787dd11834d34fbc9fdad5a446c0ee0e563807d92",
-    "bytes": 32768
+    "bytes": 32768,
+    "homebrew": true
   },
   {
     "id": "gbc-019",
@@ -1783,7 +1824,8 @@
     "ordem": 94,
     "adicionadoEm": "2026-12-07",
     "sha256": "d63f596767594c20bd276d5422b80f95304d35ede11271e0d54d8d968d6fbcfc",
-    "bytes": 65536
+    "bytes": 65536,
+    "homebrew": true
   },
   {
     "id": "gbc-020",
@@ -1802,7 +1844,8 @@
     "ordem": 95,
     "adicionadoEm": "2026-12-07",
     "sha256": "fd8fe6e023d9969935e05e7469c0f687f34a430d1a71fdeb5bb30183ce1ea2dd",
-    "bytes": 32768
+    "bytes": 32768,
+    "homebrew": true
   },
   {
     "id": "gbc-021",
@@ -1821,7 +1864,8 @@
     "ordem": 96,
     "adicionadoEm": "2026-12-07",
     "sha256": "172fbf2c83d20d8cfc262ccaf58df2d8a3c98026697abd3067675354134f94fb",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "gbc-022",
@@ -1840,7 +1884,8 @@
     "ordem": 97,
     "adicionadoEm": "2026-12-07",
     "sha256": "73953c7faa81fc9e64f9a8589f9365b728db4dceab52114c5be4d21e88b9eae6",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "gbc-023",
@@ -1859,7 +1904,8 @@
     "ordem": 98,
     "adicionadoEm": "2026-12-07",
     "sha256": "992349608125b7a90c76f0e2ca5baba232681b80c0de6518a3700098cd0f6c0b",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "gbc-024",
@@ -1878,7 +1924,8 @@
     "ordem": 99,
     "adicionadoEm": "2026-12-07",
     "sha256": "b7d22e2b5f7161d164bb2026d0ac7e2862e5660b27dc554fb7728f56d103d225",
-    "bytes": 1048576
+    "bytes": 1048576,
+    "homebrew": true
   },
   {
     "id": "gbc-025",
@@ -1897,7 +1944,8 @@
     "ordem": 100,
     "adicionadoEm": "2026-12-07",
     "sha256": "e7dc12b3d2537a11dcc959061bfb29fcfcee3b6384f7561f720c5dd45a2db133",
-    "bytes": 1048576
+    "bytes": 1048576,
+    "homebrew": true
   },
   {
     "id": "gbc-026",
@@ -1916,7 +1964,8 @@
     "ordem": 101,
     "adicionadoEm": "2026-12-07",
     "sha256": "dc01ae219265c1eaaf625a68702005502e94dcd708295c483688193fb5e64d36",
-    "bytes": 524288
+    "bytes": 524288,
+    "homebrew": true
   },
   {
     "id": "gbc-027",
@@ -1935,7 +1984,8 @@
     "ordem": 102,
     "adicionadoEm": "2026-12-07",
     "sha256": "50ccc4f71341da443caa94b148d672ee622f3dc4982c849fa479cb3f2f9b743f",
-    "bytes": 524288
+    "bytes": 524288,
+    "homebrew": true
   },
   {
     "id": "gbc-028",
@@ -1954,7 +2004,8 @@
     "ordem": 103,
     "adicionadoEm": "2026-12-07",
     "sha256": "f14efd0340903b1b00d7e8b4b39687d4bc33355ac7742267ccfddfe92f54a611",
-    "bytes": 32768
+    "bytes": 32768,
+    "homebrew": true
   },
   {
     "id": "snes-037",
@@ -1973,7 +2024,8 @@
     "ordem": 104,
     "adicionadoEm": "2026-12-07",
     "sha256": "e4c489fc273c39f79c0264bfbee8cddd84ad628d5049c3a09035d3147c1f140a",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-038",
@@ -1992,7 +2044,8 @@
     "ordem": 105,
     "adicionadoEm": "2026-12-07",
     "sha256": "112ced2509e00ac7ca6d18c026ce4aa0f8a2f754da54a03a054e8d888f888928",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-039",
@@ -2011,7 +2064,8 @@
     "ordem": 106,
     "adicionadoEm": "2026-12-07",
     "sha256": "aa07471d60b9986df194ec52a90760393693d3c27be2f7630b631e0726f7b1d4",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-040",
@@ -2030,7 +2084,8 @@
     "ordem": 107,
     "adicionadoEm": "2026-12-07",
     "sha256": "2675243671ceec5ac9688e2d78c6c0948d341840d5bee8f576f97d5ced043dca",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-041",
@@ -2049,7 +2104,8 @@
     "ordem": 108,
     "adicionadoEm": "2026-12-07",
     "sha256": "747bfa1b8c40316a042103759c96545d06de9b154b2a634bea95e90a15ae2090",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-042",
@@ -2068,7 +2124,8 @@
     "ordem": 109,
     "adicionadoEm": "2026-12-07",
     "sha256": "7122ab820eb0d7afeae892287e7c3cbe441f0c5b39876da4b522b0ce0fd155b4",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-043",
@@ -2087,7 +2144,8 @@
     "ordem": 110,
     "adicionadoEm": "2026-12-07",
     "sha256": "570e88d066c9ffd4006b9ec56eb1f2c783eaced9e4f76a1c35164c8d03ce48fb",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-044",
@@ -2106,7 +2164,8 @@
     "ordem": 111,
     "adicionadoEm": "2026-12-07",
     "sha256": "ec0b3518dc1d388da6451f6dd5f87afa7153000b4ed8070d951799504e81d8f1",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-045",
@@ -2125,7 +2184,8 @@
     "ordem": 112,
     "adicionadoEm": "2026-12-07",
     "sha256": "fef374b41df826b30ae5bfd6d73aa4611efbf49e360b86d121ddd307b9bd7b6e",
-    "bytes": 131072
+    "bytes": 131072,
+    "homebrew": true
   },
   {
     "id": "snes-046",
@@ -2144,7 +2204,8 @@
     "ordem": 113,
     "adicionadoEm": "2026-12-07",
     "sha256": "91ead9efd59ee0ff8cb41f0e75905043e6ba79ffeecde397e7ffb9038127c296",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "snes-047",
@@ -2163,7 +2224,8 @@
     "ordem": 114,
     "adicionadoEm": "2026-12-07",
     "sha256": "11d32045c69839309490676fe2dd46e3385806f79c8dad279c2d1f4ffa6027df",
-    "bytes": 524288
+    "bytes": 524288,
+    "homebrew": true
   },
   {
     "id": "snes-048",
@@ -2182,7 +2244,8 @@
     "ordem": 115,
     "adicionadoEm": "2026-12-07",
     "sha256": "ccd2939364b9eb9c7498144b439e1ca7d08a5b904f614eeda5af76ae2c4dc637",
-    "bytes": 524288
+    "bytes": 524288,
+    "homebrew": true
   },
   {
     "id": "snes-049",
@@ -2201,7 +2264,8 @@
     "ordem": 116,
     "adicionadoEm": "2026-12-07",
     "sha256": "0864982ed8fecea280bb5713db855ca449ffae7bac17615fc00776f5dd530709",
-    "bytes": 524288
+    "bytes": 524288,
+    "homebrew": true
   },
   {
     "id": "snes-050",
@@ -2220,7 +2284,8 @@
     "ordem": 117,
     "adicionadoEm": "2026-12-07",
     "sha256": "95e297a726f1b474dbf2db715e6c612851597e6d2bd4c6e087de9fb283dc7cee",
-    "bytes": 524288
+    "bytes": 524288,
+    "homebrew": true
   },
   {
     "id": "snes-051",
@@ -2239,7 +2304,8 @@
     "ordem": 118,
     "adicionadoEm": "2026-12-07",
     "sha256": "5a4af62df5896bb7687e22b64228fc67ac6b441a0f6d92ce2955877c6f7a3b85",
-    "bytes": 4194304
+    "bytes": 4194304,
+    "homebrew": true
   },
   {
     "id": "snes-052",
@@ -2258,7 +2324,8 @@
     "ordem": 119,
     "adicionadoEm": "2026-12-07",
     "sha256": "ac940bd703e71458cfded9bdde01e15234a7c80ea809a73ab23d87cd9bd8c160",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "snes-053",
@@ -2277,7 +2344,8 @@
     "ordem": 120,
     "adicionadoEm": "2026-12-07",
     "sha256": "cfc234012cc2fc3a93bd78a56c6f0c86026b3d224160a693afa9174244c182e6",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "snes-054",
@@ -2296,7 +2364,8 @@
     "ordem": 121,
     "adicionadoEm": "2026-12-07",
     "sha256": "23c491eb1980b281d945a2227b6d7c2067340840148e35b5cc18d322370bfc2b",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "snes-055",
@@ -2315,7 +2384,8 @@
     "ordem": 122,
     "adicionadoEm": "2026-12-07",
     "sha256": "06369b36afa27c1c3a8e79cb1d1604360d9d86a299cfcd2a5707d247648de6e0",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
   },
   {
     "id": "snes-056",
@@ -2334,6 +2404,1227 @@
     "ordem": 123,
     "adicionadoEm": "2026-12-07",
     "sha256": "fef8d65fa090e183034632fb336ce9e017e435c4f1fcaf25def9b8808139309f",
-    "bytes": 262144
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "gb-002",
+    "nome": "Unstoppable Knight",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Homebrew",
+    "desenvolvedora": "Rafagars",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Rafagars. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-002/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-002/imagens/capa.png",
+    "banner": "jogos/gb/jogo-002/imagens/capa.png",
+    "logo": "",
+    "ordem": 124,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "42637b68a3d2806062ba410eb848e7ff2c021829a0fb616d15e3b56643f241fc",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-003",
+    "nome": "Breksta's Cat",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "NotImplementedLife",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por NotImplementedLife. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-003/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-003/imagens/capa.png",
+    "banner": "jogos/gb/jogo-003/imagens/capa.png",
+    "logo": "",
+    "ordem": 125,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "e46dc09ce51b0bf3ca5c4539350ab7e2d4ea4d428329540605aa0a978ac3ece8",
+    "bytes": 131072,
+    "homebrew": true
+  },
+  {
+    "id": "gb-004",
+    "nome": "Alien Invasion",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Ação",
+    "desenvolvedora": "FerrantePescara",
+    "descricao": "Homebrew de ação para Game Boy, por FerrantePescara. Licença GPL-3.0-only.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-004/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-004/imagens/capa.png",
+    "banner": "jogos/gb/jogo-004/imagens/capa.png",
+    "logo": "",
+    "ordem": 126,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "78cbb13080f587c108d8a18661db7d7b4a5c14c730f5bb86794a41132035fbf0",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-005",
+    "nome": "GB Corp.",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Homebrew",
+    "desenvolvedora": "Dr. Ludos",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Dr. Ludos. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-005/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-005/imagens/capa.png",
+    "banner": "jogos/gb/jogo-005/imagens/capa.png",
+    "logo": "",
+    "ordem": 127,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "5a39926a23ff50448859b2d924d8bba5a8c68db91563783f0c593a3aa8e7bad3",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-006",
+    "nome": "Sushi Nights",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Homebrew",
+    "desenvolvedora": "Zalo",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Zalo. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-006/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-006/imagens/capa.png",
+    "banner": "jogos/gb/jogo-006/imagens/capa.png",
+    "logo": "",
+    "ordem": 128,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "5b3203e60e8815acf75e25c5ae369815da047c0f46b81ad3bcc8513ce7167e25",
+    "bytes": 131072,
+    "homebrew": true
+  },
+  {
+    "id": "gb-007",
+    "nome": "Dawn Will Come",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Homebrew",
+    "desenvolvedora": "eishiya",
+    "descricao": "Homebrew de jogo independente para Game Boy, por eishiya. Licença MIT / CC-BY-4.0 (Assets).",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-007/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-007/imagens/capa.png",
+    "banner": "jogos/gb/jogo-007/imagens/capa.png",
+    "logo": "",
+    "ordem": 129,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "3a3b9881b5a3a3708e217efd73f443f6a97782d3b0d3a2086e1a00ac176e5e9f",
+    "bytes": 2097152,
+    "homebrew": true
+  },
+  {
+    "id": "gb-008",
+    "nome": "El Dueloroso",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Homebrew",
+    "desenvolvedora": "Adrián JG",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Adrián JG. Licença GPL-3.0.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-008/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-008/imagens/capa.png",
+    "banner": "jogos/gb/jogo-008/imagens/capa.png",
+    "logo": "",
+    "ordem": 130,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "21b8c78aec985c9c9335db154b186adde9e2aaba32fc7ed76c9cf37cb8ffcf3c",
+    "bytes": 65536,
+    "homebrew": true
+  },
+  {
+    "id": "gb-009",
+    "nome": "corrib75",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Homebrew",
+    "desenvolvedora": "gearfo",
+    "descricao": "Homebrew de jogo independente para Game Boy, por gearfo. Licença GPL-3.0.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-009/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-009/imagens/capa.png",
+    "banner": "jogos/gb/jogo-009/imagens/capa.png",
+    "logo": "",
+    "ordem": 131,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "9ef17859e70db0adb10f4e7b843f4228a4369acc51ec4b8142515937d7a58ff8",
+    "bytes": 131072,
+    "homebrew": true
+  },
+  {
+    "id": "gb-010",
+    "nome": "Renegade Rush",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Homebrew",
+    "desenvolvedora": "quinnp",
+    "descricao": "Homebrew de jogo independente para Game Boy, por quinnp. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-010/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-010/imagens/capa.png",
+    "banner": "jogos/gb/jogo-010/imagens/capa.png",
+    "logo": "",
+    "ordem": 132,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "0511a3de1bb59a5bd8bcf4e1463df7ea03a2aae66f30542b85ee51aa25f527a6",
+    "bytes": 65536,
+    "homebrew": true
+  },
+  {
+    "id": "gb-011",
+    "nome": "Porklike GB",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Homebrew",
+    "desenvolvedora": "binji",
+    "descricao": "Homebrew de jogo independente para Game Boy, por binji. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-011/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-011/imagens/capa.png",
+    "banner": "jogos/gb/jogo-011/imagens/capa.png",
+    "logo": "",
+    "ordem": 133,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "d4ee86833a580c92aa789aef03407b90a6cc6eb27e70d3477c41c970d0cf3f11",
+    "bytes": 65536,
+    "homebrew": true
+  },
+  {
+    "id": "gb-012",
+    "nome": "Pocket Dragster",
+    "console": "Game Boy",
+    "ano": "2026",
+    "genero": "Simulação",
+    "desenvolvedora": "Jaensche",
+    "descricao": "Homebrew de simulação para Game Boy, por Jaensche. Licença GPL-3.0-only.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-012/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-012/imagens/capa.png",
+    "banner": "jogos/gb/jogo-012/imagens/capa.png",
+    "logo": "",
+    "ordem": 134,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "94d39dfb37aa46c4d7d2523d0d518b0a9d2acbc1bc2d7c5fe73f990566896ff4",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-013",
+    "nome": "Dorotea",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Aventura",
+    "desenvolvedora": "Pasquale 'Pasqui industry' Pignataro",
+    "descricao": "Homebrew de aventura para Game Boy, por Pasquale 'Pasqui industry' Pignataro. Licença CC-BY-NC-ND-4.0.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-013/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-013/imagens/capa.png",
+    "banner": "jogos/gb/jogo-013/imagens/capa.png",
+    "logo": "",
+    "ordem": 135,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "d5da803ac2c0f79417e0a9dcebf92621d33f91cbb52500b5cfe7b895bfbe7073",
+    "bytes": 524288,
+    "homebrew": true
+  },
+  {
+    "id": "gb-014",
+    "nome": "Scorching Light",
+    "console": "Game Boy",
+    "ano": "2026",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "Pasquale 'Pasqui industry' Pignataro",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por Pasquale 'Pasqui industry' Pignataro. Licença CC-BY-NC-ND-4.0.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-014/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-014/imagens/capa.png",
+    "banner": "jogos/gb/jogo-014/imagens/capa.png",
+    "logo": "",
+    "ordem": 136,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "52c3669a986b7d720480799a18d9ba717af95ecc7d6ce6650c72a31d3e52d261",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "gb-015",
+    "nome": "Pluto's Corner",
+    "console": "Game Boy",
+    "ano": "2019",
+    "genero": "Plataforma",
+    "desenvolvedora": "bbbbbr",
+    "descricao": "Homebrew de plataforma para Game Boy, por bbbbbr. Licença CC-BY-NC-SA.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-015/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-015/imagens/capa.png",
+    "banner": "jogos/gb/jogo-015/imagens/capa.png",
+    "logo": "",
+    "ordem": 137,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "1647c713b49641a69d719238dde2e7015699389adefbd1f4b340bc0b6cd41d68",
+    "bytes": 65536,
+    "homebrew": true
+  },
+  {
+    "id": "gb-016",
+    "nome": "Max Pirate Extra Boom",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Ação",
+    "desenvolvedora": "Lemmy Hawkins",
+    "descricao": "Homebrew de ação para Game Boy, por Lemmy Hawkins. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-016/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-016/imagens/capa.png",
+    "banner": "jogos/gb/jogo-016/imagens/capa.png",
+    "logo": "",
+    "ordem": 138,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "11320e82aea34d56c3b8b5cabd3c15122ff0bbb281ec397d39b3f80a0bda688c",
+    "bytes": 65536,
+    "homebrew": true
+  },
+  {
+    "id": "gb-017",
+    "nome": "Pizza Palace",
+    "console": "Game Boy",
+    "ano": "",
+    "genero": "Homebrew",
+    "desenvolvedora": "Zone Booth",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Zone Booth. Licença GPL-3.0-only.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-017/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-017/imagens/capa.png",
+    "banner": "jogos/gb/jogo-017/imagens/capa.png",
+    "logo": "",
+    "ordem": 139,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "40ae5e447079216af2a95ff446039aa3b65d42edaffee9e113305d1a4bf5ed33",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "gb-018",
+    "nome": "Bit Bang",
+    "console": "Game Boy",
+    "ano": "2024",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "StudioGuma",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por StudioGuma. Licença GPL-3.0-or-later.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-018/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-018/imagens/capa.png",
+    "banner": "jogos/gb/jogo-018/imagens/capa.png",
+    "logo": "",
+    "ordem": 140,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "2a4e25370cab3fa7b76a7ca630321b585be70aa4030ac776228c0641154c7735",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-019",
+    "nome": "Max Pirate",
+    "console": "Game Boy",
+    "ano": "2024",
+    "genero": "Ação",
+    "desenvolvedora": "Lemmy Hawkins",
+    "descricao": "Homebrew de ação para Game Boy, por Lemmy Hawkins. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-019/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-019/imagens/capa.png",
+    "banner": "jogos/gb/jogo-019/imagens/capa.png",
+    "logo": "",
+    "ordem": 141,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "ade748a976cc87d382cf538daf441a3545c324c81d5fcda1f89ec0511b227d7a",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-020",
+    "nome": "Pelmanism",
+    "console": "Game Boy",
+    "ano": "",
+    "genero": "Homebrew",
+    "desenvolvedora": "TeamKNOx",
+    "descricao": "Homebrew de jogo independente para Game Boy, por TeamKNOx. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-020/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-020/imagens/capa.png",
+    "banner": "jogos/gb/jogo-020/imagens/capa.png",
+    "logo": "",
+    "ordem": 142,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "3dcfc0c06543f3006a2d8344661c9da94b5266c34a4e310d8f42b8f17ded6a0a",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-021",
+    "nome": "5 mazes: Master levels",
+    "console": "Game Boy",
+    "ano": "",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "godai / Gniazdo Światów",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por godai / Gniazdo Światów. Licença CC-BY-SA 4.0.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-021/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-021/imagens/capa.png",
+    "banner": "jogos/gb/jogo-021/imagens/capa.png",
+    "logo": "",
+    "ordem": 143,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "abc7cb1a6f83a8770822c189dc2a978116a025cd393106791e1b6c977c8b4034",
+    "bytes": 524288,
+    "homebrew": true
+  },
+  {
+    "id": "gb-022",
+    "nome": "WYRMHOLE",
+    "console": "Game Boy",
+    "ano": "2022",
+    "genero": "Tiro",
+    "desenvolvedora": "quinnp",
+    "descricao": "Homebrew de tiro para Game Boy, por quinnp. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-022/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-022/imagens/capa.png",
+    "banner": "jogos/gb/jogo-022/imagens/capa.png",
+    "logo": "",
+    "ordem": 144,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "a5e07f89119ee9c93aa50ec1ff828b2441781fa9b1a137f03af7b6c53ce03252",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-023",
+    "nome": "Rex Run",
+    "console": "Game Boy",
+    "ano": "2019",
+    "genero": "Homebrew",
+    "desenvolvedora": "el_seyf",
+    "descricao": "Homebrew de jogo independente para Game Boy, por el_seyf. Licença GPL-3.0.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-023/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-023/imagens/capa.png",
+    "banner": "jogos/gb/jogo-023/imagens/capa.png",
+    "logo": "",
+    "ordem": 145,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "9e074f66648f709528e4fc908dd979d098d74ab54cb24d09a75fa69d674eccaf",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-024",
+    "nome": "Squishy the Turtle",
+    "console": "Game Boy",
+    "ano": "2015",
+    "genero": "Homebrew",
+    "desenvolvedora": "Cppchriscpp",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Cppchriscpp. Licença MIT.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-024/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-024/imagens/capa.png",
+    "banner": "jogos/gb/jogo-024/imagens/capa.png",
+    "logo": "",
+    "ordem": 146,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "ac1e2eff95cdcf71ed931bd16c88f080038977b8b9dcde433bc023ee6b86c021",
+    "bytes": 131072,
+    "homebrew": true
+  },
+  {
+    "id": "gb-025",
+    "nome": "5 mazes",
+    "console": "Game Boy",
+    "ano": "",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "godai / Gniazdo Światów",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por godai / Gniazdo Światów. Licença CC-BY-SA 4.0.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-025/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-025/imagens/capa.png",
+    "banner": "jogos/gb/jogo-025/imagens/capa.png",
+    "logo": "",
+    "ordem": 147,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "4cb6a4a021056164dfad11ba041cb1c36d7453d2ebe6bb7fa9fe4b3eadbc4c60",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "gb-026",
+    "nome": "5 more mazes",
+    "console": "Game Boy",
+    "ano": "",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "godai / Gniazdo Światów",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por godai / Gniazdo Światów. Licença CC-BY-SA 4.0.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-026/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-026/imagens/capa.png",
+    "banner": "jogos/gb/jogo-026/imagens/capa.png",
+    "logo": "",
+    "ordem": 148,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "95d095823ecbf9f31482e7981a06e34a1d5b966d4a5b62bf89f4f89b2f1cf318",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "gb-027",
+    "nome": "Grub Glide",
+    "console": "Game Boy",
+    "ano": "",
+    "genero": "Ação",
+    "desenvolvedora": "Ethan Hazel",
+    "descricao": "Homebrew de ação para Game Boy, por Ethan Hazel. Licença Zlib.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-027/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-027/imagens/capa.png",
+    "banner": "jogos/gb/jogo-027/imagens/capa.png",
+    "logo": "",
+    "ordem": 149,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "7cb3d8ae5dd5d042436982f0e78a5daab4d99620eb50adb260cab9b37221b9c0",
+    "bytes": 65536,
+    "homebrew": true
+  },
+  {
+    "id": "gb-028",
+    "nome": "Big2Small",
+    "console": "Game Boy",
+    "ano": "2021",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "mdsteele",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por mdsteele. Licença GPL-3.0-or-later.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-028/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-028/imagens/capa.png",
+    "banner": "jogos/gb/jogo-028/imagens/capa.png",
+    "logo": "",
+    "ordem": 150,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "59c096333f93c12c8eb25a5fcffa2be15001abcd5d20b9a82c2bc2dae7e625b2",
+    "bytes": 65536,
+    "homebrew": true
+  },
+  {
+    "id": "gb-029",
+    "nome": "AIRPLANZ",
+    "console": "Game Boy",
+    "ano": "",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "NotImplementedLife",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por NotImplementedLife. Licença GPL-3.0-only.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-029/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-029/imagens/capa.png",
+    "banner": "jogos/gb/jogo-029/imagens/capa.png",
+    "logo": "",
+    "ordem": 151,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "736b821e17f5509d9b0088289977e1232e18338cad923f3e5588300d8622a662",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-030",
+    "nome": "Crystal Lake",
+    "console": "Game Boy",
+    "ano": "2020",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "VHVS",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por VHVS. Licença Zlib.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-030/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-030/imagens/capa.png",
+    "banner": "jogos/gb/jogo-030/imagens/capa.png",
+    "logo": "",
+    "ordem": 152,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "1688e11265c729eecbd26e46c4090dfcdcb79637800b8ca92d6c3170684826c5",
+    "bytes": 1048576,
+    "homebrew": true
+  },
+  {
+    "id": "gb-031",
+    "nome": "Libbet and the Magic Floor",
+    "console": "Game Boy",
+    "ano": "2018",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "Damian Yerrick",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por Damian Yerrick. Licença Zlib.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-031/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-031/imagens/capa.png",
+    "banner": "jogos/gb/jogo-031/imagens/capa.png",
+    "logo": "",
+    "ordem": 153,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "079d161bf2bff4f3baec01339b4f6f02ff6f966c69456885a165b97aac11fa12",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-032",
+    "nome": "madpews battlegrounds",
+    "console": "Game Boy",
+    "ano": "2020",
+    "genero": "Homebrew",
+    "desenvolvedora": "madpew",
+    "descricao": "Homebrew de jogo independente para Game Boy, por madpew. Licença Unlicense.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-032/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-032/imagens/capa.png",
+    "banner": "jogos/gb/jogo-032/imagens/capa.png",
+    "logo": "",
+    "ordem": 154,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "6aa0bfb4223def21034226ce61550ed1efb64da72a2b41a2f7d702a902ece4f3",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-033",
+    "nome": "Operation: Followthrough",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Tiro",
+    "desenvolvedora": "Cobra!",
+    "descricao": "Homebrew de tiro para Game Boy, por Cobra!.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-033/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-033/imagens/capa.png",
+    "banner": "jogos/gb/jogo-033/imagens/capa.png",
+    "logo": "",
+    "ordem": 155,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "d408724fae894e65582a892e27ed42eded7f845e74ee3b21bbb0cedc93608317",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-034",
+    "nome": "Lazz & \"The City\"",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Plataforma",
+    "desenvolvedora": "Roleander",
+    "descricao": "Homebrew de plataforma para Game Boy, por Roleander.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-034/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-034/imagens/capa.png",
+    "banner": "jogos/gb/jogo-034/imagens/capa.png",
+    "logo": "",
+    "ordem": 156,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "4c4c69db326ca73a237945162c3539ce0ef4f452a8cc64617acf61745886d1a9",
+    "bytes": 131072,
+    "homebrew": true
+  },
+  {
+    "id": "gb-035",
+    "nome": "GB BASIC - Starter Kit - Reversi",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Homebrew",
+    "desenvolvedora": "Tony Wang",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Tony Wang.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-035/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-035/imagens/capa.png",
+    "banner": "jogos/gb/jogo-035/imagens/capa.png",
+    "logo": "",
+    "ordem": 157,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "0896012623c1a09392385aad229970d835dbbb5265b346ef59d091eca40bb3d7",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "gb-036",
+    "nome": "Crate Pusher",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "[TheDarkTiger]",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por [TheDarkTiger].",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-036/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-036/imagens/capa.png",
+    "banner": "jogos/gb/jogo-036/imagens/capa.png",
+    "logo": "",
+    "ordem": 158,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "951448459bdf997aa73701af048270db693c403543eb34933677e72175baea93",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-037",
+    "nome": "Sliding Puzzle",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "LucidLyes",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por LucidLyes.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-037/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-037/imagens/capa.png",
+    "banner": "jogos/gb/jogo-037/imagens/capa.png",
+    "logo": "",
+    "ordem": 159,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "be05dad50054c10e8d392f6f88fe59624a54a3786e11b09f7ca77be865c59e69",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-038",
+    "nome": "Colônia",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Homebrew",
+    "desenvolvedora": "Zani.Pixels ಠ_ಠ",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Zani.Pixels ಠ_ಠ.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-038/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-038/imagens/capa.png",
+    "banner": "jogos/gb/jogo-038/imagens/capa.png",
+    "logo": "",
+    "ordem": 160,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "99bae0b2fbd5fa54c0c280b0dbcecd5cdef617d3ee9bd7ea1b596e6f7aa555d6",
+    "bytes": 524288,
+    "homebrew": true
+  },
+  {
+    "id": "gb-039",
+    "nome": "X-Frame (Prototype)",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Tiro",
+    "desenvolvedora": "Arvex",
+    "descricao": "Homebrew de tiro para Game Boy, por Arvex.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-039/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-039/imagens/capa.png",
+    "banner": "jogos/gb/jogo-039/imagens/capa.png",
+    "logo": "",
+    "ordem": 161,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "0afa43f97c5081ac453894cc41932a4c9a6ffe7a9fb7411ea934e8def87b50c9",
+    "bytes": 131072,
+    "homebrew": true
+  },
+  {
+    "id": "gb-040",
+    "nome": "Ticket Check!",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Aventura",
+    "desenvolvedora": "Kirbo",
+    "descricao": "Homebrew de aventura para Game Boy, por Kirbo.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-040/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-040/imagens/capa.png",
+    "banner": "jogos/gb/jogo-040/imagens/capa.png",
+    "logo": "",
+    "ordem": 162,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "150d580681ad4c762c09104ca700dfe6097550fdf6fd83555c8641ef1f7d1c5e",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "gb-041",
+    "nome": "Pilot Care",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Simulação",
+    "desenvolvedora": "King the Asix",
+    "descricao": "Homebrew de simulação para Game Boy, por King the Asix.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-041/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-041/imagens/capa.png",
+    "banner": "jogos/gb/jogo-041/imagens/capa.png",
+    "logo": "",
+    "ordem": 163,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "d4490bc33fe662ce3df0a33aad5aa40917f29b857dd914e835f69f3ac5bf07f7",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "gb-042",
+    "nome": "PocketWare",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Ação",
+    "desenvolvedora": "lavallure",
+    "descricao": "Homebrew de ação para Game Boy, por lavallure.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-042/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-042/imagens/capa.png",
+    "banner": "jogos/gb/jogo-042/imagens/capa.png",
+    "logo": "",
+    "ordem": 164,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "b638087fb6bd658d3f80da1a9a726ce0e53e05a8edd62332a4460348b3049667",
+    "bytes": 1048576,
+    "homebrew": true
+  },
+  {
+    "id": "gb-043",
+    "nome": "Mega Mall DS",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Homebrew",
+    "desenvolvedora": "Horatio Fresh",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Horatio Fresh.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-043/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-043/imagens/capa.png",
+    "banner": "jogos/gb/jogo-043/imagens/capa.png",
+    "logo": "",
+    "ordem": 165,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "7156dd1eae2c7b8790016b5c7e4ae66bc2b17d30c8b4551e94343c3082ec50e2",
+    "bytes": 524288,
+    "homebrew": true
+  },
+  {
+    "id": "gb-044",
+    "nome": "Bomb Tracker",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "RetroBitNinja",
+    "descricao": "Homebrew de quebra-cabeça para Game Boy, por RetroBitNinja.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-044/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-044/imagens/capa.jpg",
+    "banner": "jogos/gb/jogo-044/imagens/capa.jpg",
+    "logo": "",
+    "ordem": 166,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "798ab6f8b5529c3f86decaaedf71e6372c1547431af71a2bb2f103b23989258e",
+    "bytes": 131072,
+    "homebrew": true
+  },
+  {
+    "id": "gb-045",
+    "nome": "Restaurant Rumble",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Homebrew",
+    "desenvolvedora": "2BrownBoyz",
+    "descricao": "Homebrew de jogo independente para Game Boy, por 2BrownBoyz.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-045/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-045/imagens/capa.png",
+    "banner": "jogos/gb/jogo-045/imagens/capa.png",
+    "logo": "",
+    "ordem": 167,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "017537449f608a99fee385de030895a6bcf7e6280bdfba53349706c1acfd72bb",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "gb-046",
+    "nome": "Abyss - GBCompo2025",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Aventura",
+    "desenvolvedora": "mr.papshmir",
+    "descricao": "Homebrew de aventura para Game Boy, por mr.papshmir.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-046/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-046/imagens/capa.png",
+    "banner": "jogos/gb/jogo-046/imagens/capa.png",
+    "logo": "",
+    "ordem": 168,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "d350e7e064e72652f5971b8633bfecc85c1eddc440375dd8272327e4b0c6e73d",
+    "bytes": 524288,
+    "homebrew": true
+  },
+  {
+    "id": "gb-047",
+    "nome": "Game of Life Kuzushi",
+    "console": "Game Boy",
+    "ano": "",
+    "genero": "Ação",
+    "desenvolvedora": "Tardigrade",
+    "descricao": "Homebrew de ação para Game Boy, por Tardigrade.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-047/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-047/imagens/capa.png",
+    "banner": "jogos/gb/jogo-047/imagens/capa.png",
+    "logo": "",
+    "ordem": 169,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "26483b08e68e9b0d4b3ae9e8f773671f6bb36b338bcd935ccf519b8c2e779f84",
+    "bytes": 65536,
+    "homebrew": true
+  },
+  {
+    "id": "gb-048",
+    "nome": "George Demoscene",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Homebrew",
+    "desenvolvedora": "Black Rook Games",
+    "descricao": "Homebrew de jogo independente para Game Boy, por Black Rook Games.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-048/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-048/imagens/capa.png",
+    "banner": "jogos/gb/jogo-048/imagens/capa.png",
+    "logo": "",
+    "ordem": 170,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "b1a72e71c1bdbc7f9981c41a82e87eb00d186ca684862946066be90176b1b702",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "gb-049",
+    "nome": "a Glitch in Slime",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Homebrew",
+    "desenvolvedora": "MissingNo.Studio",
+    "descricao": "Homebrew de jogo independente para Game Boy, por MissingNo.Studio.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-049/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-049/imagens/capa.jpg",
+    "banner": "jogos/gb/jogo-049/imagens/capa.jpg",
+    "logo": "",
+    "ordem": 171,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "8e58bb4f95f15a31f92f456ade96e87749f32a008a35575d19391fdb723a923a",
+    "bytes": 524288,
+    "homebrew": true
+  },
+  {
+    "id": "gb-050",
+    "nome": "Ningami 2",
+    "console": "Game Boy",
+    "ano": "2025",
+    "genero": "Cartas",
+    "desenvolvedora": "Bownly",
+    "descricao": "Homebrew de cartas para Game Boy, por Bownly.",
+    "destaque": false,
+    "core": "gb",
+    "rom": "jogos/gb/jogo-050/rom/jogo.gb",
+    "capa": "jogos/gb/jogo-050/imagens/capa.png",
+    "banner": "jogos/gb/jogo-050/imagens/capa.png",
+    "logo": "",
+    "ordem": 172,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "f2f27bdf08ce0264e6b84dd40e13e88dab636b0ec0346d3601fc6fe10f2ac842",
+    "bytes": 524288,
+    "homebrew": true
+  },
+  {
+    "id": "snes-058",
+    "nome": "Bioworm",
+    "console": "SNES",
+    "ano": "1996",
+    "genero": "Arcade",
+    "desenvolvedora": "Wani",
+    "descricao": "Guie a minhoca e faça ela crescer sem bater.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-58/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-58/imagens/capa.png",
+    "banner": "jogos/snes/jogo-58/imagens/capa.png",
+    "logo": "",
+    "ordem": 173,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "8d63072fce847b62690c4b513fc53b97f1efb361d1f0a4b755d4d2146fc4880f",
+    "bytes": 131072,
+    "homebrew": true
+  },
+  {
+    "id": "snes-059",
+    "nome": "DynaMate",
+    "console": "SNES",
+    "ano": "2003",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "Desconhecido",
+    "descricao": "Quebra-cabeça de mover blocos explosivos.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-59/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-59/imagens/capa.png",
+    "banner": "jogos/snes/jogo-59/imagens/capa.png",
+    "logo": "",
+    "ordem": 174,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "8b1777cbe42f192aab02a27abe9083ed78d4ba46ddeaac53c630e2c810b7eae3",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "snes-060",
+    "nome": "Frog Nes",
+    "console": "SNES",
+    "ano": "1996",
+    "genero": "Arcade",
+    "desenvolvedora": "Anthrox",
+    "descricao": "Atravesse a rua e o rio com o sapo.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-60/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-60/imagens/capa.png",
+    "banner": "jogos/snes/jogo-60/imagens/capa.png",
+    "logo": "",
+    "ordem": 175,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "563a5683e7565969e06b00518ccbdfec1098b76c6aa72663277de00473c13e9a",
+    "bytes": 851968,
+    "homebrew": true
+  },
+  {
+    "id": "snes-061",
+    "nome": "Hysteria",
+    "console": "SNES",
+    "ano": "1995",
+    "genero": "Ação",
+    "desenvolvedora": "Anthrox",
+    "descricao": "Jogo de ação homebrew de domínio público.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-61/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-61/imagens/capa.png",
+    "banner": "jogos/snes/jogo-61/imagens/capa.png",
+    "logo": "",
+    "ordem": 176,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "58c879f956e3365b8fcadc7fc4c258e832ac94d99ff3d04c712c3987ae588f94",
+    "bytes": 622592,
+    "homebrew": true
+  },
+  {
+    "id": "snes-062",
+    "nome": "Lotto",
+    "console": "SNES",
+    "ano": "1996",
+    "genero": "Sorte",
+    "desenvolvedora": "Paul Lay",
+    "descricao": "Simulador de sorteio de loteria.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-62/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-62/imagens/capa.png",
+    "banner": "jogos/snes/jogo-62/imagens/capa.png",
+    "logo": "",
+    "ordem": 177,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "cc11b2413d022588573971db7b8e34e4e847285d182134b48241d7f75320e21e",
+    "bytes": 98304,
+    "homebrew": true
+  },
+  {
+    "id": "snes-063",
+    "nome": "MazezaM",
+    "console": "SNES",
+    "ano": "2003",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "drHirudo",
+    "descricao": "Empurre as fileiras de blocos para abrir caminho até a saída.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-63/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-63/imagens/capa.png",
+    "banner": "jogos/snes/jogo-63/imagens/capa.png",
+    "logo": "",
+    "ordem": 178,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "45f10e9e2ed83ab26dd8dd0e836d17a114c2c8c4a22f0bc06c61977cbed477e0",
+    "bytes": 262144,
+    "homebrew": true
+  },
+  {
+    "id": "snes-064",
+    "nome": "Pong (Zophar)",
+    "console": "SNES",
+    "ano": "1996",
+    "genero": "Esporte",
+    "desenvolvedora": "Desconhecido",
+    "descricao": "Versão simples de pingue-pongue de domínio público.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-64/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-64/imagens/capa.png",
+    "banner": "jogos/snes/jogo-64/imagens/capa.png",
+    "logo": "",
+    "ordem": 179,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "d782fa9dacf258e9939036afcc7e449e4544b9171ccce9729438bfe1918cf6dd",
+    "bytes": 32768,
+    "homebrew": true
+  },
+  {
+    "id": "snes-065",
+    "nome": "Rockfall",
+    "console": "SNES",
+    "ano": "2003",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "Rockfall Team",
+    "descricao": "Cave túneis, recolha diamantes e fuja das pedras.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-65/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-65/imagens/capa.png",
+    "banner": "jogos/snes/jogo-65/imagens/capa.png",
+    "logo": "",
+    "ordem": 180,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "26910115fd16c3f9df3cb34b756b91c2b1950b6c12103a6c23ea78413af0b6da",
+    "bytes": 393216,
+    "homebrew": true
+  },
+  {
+    "id": "snes-066",
+    "nome": "Shoot",
+    "console": "SNES",
+    "ano": "1996",
+    "genero": "Tiro",
+    "desenvolvedora": "Wani",
+    "descricao": "Jogo de tiro simples de domínio público.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-66/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-66/imagens/capa.png",
+    "banner": "jogos/snes/jogo-66/imagens/capa.png",
+    "logo": "",
+    "ordem": 181,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "f820bd201124ef34b8884f12735cc4c6cbbfbbb453a63b6918b3a3401f6124de",
+    "bytes": 65536,
+    "homebrew": true
+  },
+  {
+    "id": "snes-067",
+    "nome": "Snake Blaster",
+    "console": "SNES",
+    "ano": "1996",
+    "genero": "Arcade",
+    "desenvolvedora": "Smile",
+    "descricao": "Variação do jogo da cobrinha.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-67/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-67/imagens/capa.png",
+    "banner": "jogos/snes/jogo-67/imagens/capa.png",
+    "logo": "",
+    "ordem": 182,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "d36f503b2aa81be2274a2a3e595c8512b47de993bfed06e4fc9246dc18b71fd6",
+    "bytes": 98304,
+    "homebrew": true
+  },
+  {
+    "id": "snes-068",
+    "nome": "Tic Tac Toe",
+    "console": "SNES",
+    "ano": "1996",
+    "genero": "Quebra-cabeça",
+    "desenvolvedora": "TimSoft",
+    "descricao": "Jogo da velha.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-68/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-68/imagens/capa.png",
+    "banner": "jogos/snes/jogo-68/imagens/capa.png",
+    "logo": "",
+    "ordem": 183,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "b17159ee414eaa578489d8bdef6e6a5e386adb1cfe2133e651a2a17732c8481f",
+    "bytes": 98304,
+    "homebrew": true
+  },
+  {
+    "id": "snes-069",
+    "nome": "Airwolf '92",
+    "console": "SNES",
+    "ano": "1992",
+    "genero": "Tiro",
+    "desenvolvedora": "Pure Byte",
+    "descricao": "Jogo de helicóptero de domínio público.",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-69/rom/jogo.sfc",
+    "capa": "jogos/snes/jogo-69/imagens/capa.png",
+    "banner": "jogos/snes/jogo-69/imagens/capa.png",
+    "logo": "",
+    "ordem": 184,
+    "adicionadoEm": "2026-12-07",
+    "sha256": "a74963440e8cd2a0de5bdcc6f257cd77c02dce8de5fbb5e2c88c611256df4854",
+    "bytes": 557056,
+    "homebrew": true
   }
 ]

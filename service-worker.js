@@ -1,4 +1,4 @@
-const CACHE_VERSION = "retroplay-streaming-v2";
+const CACHE_VERSION = "retroplay-streaming-v3";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const IMAGE_CACHE = `${CACHE_VERSION}-images`;
 const APP_SHELL = [
@@ -6,7 +6,7 @@ const APP_SHELL = [
   "./index.html",
   "./css/streaming.css?v=streaming-1-0",
   "./js/boot.js?v=streaming-1-0",
-  "./js/app.js?v=streaming-1-0",
+  "./js/app.js?v=organizado-1-0",
   "./login.html",
   "./conta.html",
   "./js/supabase.js?v=auth-1-0",

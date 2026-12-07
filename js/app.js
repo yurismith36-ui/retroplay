@@ -179,12 +179,18 @@ function renderRows() {
   const newest = [...state.games].sort(byNewest);
   const favorites = newest.filter(game => state.favorites.has(game.id));
 
-  let html = rowHtml("Adicionados recentemente", newest, "data-see-all");
+  const classics = newest.filter(game => !game.homebrew);
+  let html = rowHtml("Adicionados recentemente", classics.length ? classics : newest, "data-see-all");
   html += rowHtml("Seus favoritos", favorites, "data-see-favorites");
 
+  // Jogos originais primeiro; os homebrew ficam em fileiras próprias, por console.
   SYSTEMS.forEach(system => {
-    const list = newest.filter(game => game.console === system.name);
+    const list = classics.filter(game => game.console === system.name);
     html += rowHtml(system.title, list, `data-console="${escapeHtml(system.name)}"`);
+  });
+  SYSTEMS.forEach(system => {
+    const list = newest.filter(game => game.homebrew && game.console === system.name);
+    html += rowHtml(`Homebrew · ${system.title}`, list, `data-console="${escapeHtml(system.name)}"`);
   });
 
   elements.rows.innerHTML = html;
@@ -204,7 +210,7 @@ function filteredGames() {
 
   if (state.sort === "nome") result.sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
   else if (state.sort === "ano") result.sort((a, b) => Number(b.ano || 0) - Number(a.ano || 0));
-  else result.sort(byNewest);
+  else result.sort((a, b) => Number(Boolean(a.homebrew)) - Number(Boolean(b.homebrew)) || byNewest(a, b));
 
   return result;
 }
@@ -236,8 +242,10 @@ function pickFeaturedGame() {
   if (!state.games.length) return null;
 
   const previousId = sessionStorage.getItem("retroplay-last-featured-game");
-  const available = state.games.filter(game => game.id !== previousId);
-  const pool = available.length ? available : state.games;
+  const classics = state.games.filter(game => !game.homebrew);
+  const base = classics.length ? classics : state.games;
+  const available = base.filter(game => game.id !== previousId);
+  const pool = available.length ? available : base;
   const game = pool[Math.floor(Math.random() * pool.length)];
 
   sessionStorage.setItem("retroplay-last-featured-game", game.id);
