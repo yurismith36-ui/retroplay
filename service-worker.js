@@ -1,4 +1,4 @@
-const CACHE_VERSION = "retroplay-streaming-v1";
+const CACHE_VERSION = "retroplay-streaming-v2";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const IMAGE_CACHE = `${CACHE_VERSION}-images`;
 const APP_SHELL = [
@@ -40,6 +40,11 @@ self.addEventListener("fetch", event => {
   const isNavigation = request.mode === "navigate";
   const isCatalog = url.pathname.endsWith("/dados/games.json");
   const isImage = request.destination === "image";
+  const isStaticAsset = ["script", "style", "font", "manifest"].includes(request.destination);
+
+  // ROMs, saves e qualquer outro download feito pelo emulador passam direto para a rede.
+  // Guardar uma ROM grande (ex.: N64 de 32 MB) no cache derruba o download no iPhone.
+  if (!isNavigation && !isCatalog && !isImage && !isStaticAsset) return;
 
   if (isNavigation || isCatalog) {
     event.respondWith(networkFirst(request));
