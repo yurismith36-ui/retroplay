@@ -164,139 +164,100 @@
   <link rel="sitemap" type="application/xml" href="sitemap.xml">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="preconnect" href="https://cdn.emulatorjs.org" crossorigin>
-  <script src="js/boot.js?v=performance-2-1"></script>
-  <link rel="stylesheet" href="css/style.css?v=auth-1-0">
+  <script src="js/boot.js?v=streaming-1-0"></script>
+  <link rel="stylesheet" href="css/streaming.css?v=streaming-1-0">
 </head>
-<body>
-  <div class="page-shell">
-    <header class="site-header">
-      <a class="logo-area" href="index.html" aria-label="Página inicial do RetroPlay">
-        <img src="assets/controle-retro.svg" alt="" class="logo-controller">
-        <div>
-          <div class="logo-title">RETROPLAY</div>
-          <div class="logo-subtitle">JOGOS CLÁSSICOS, DIVERSÃO ETERNA</div>
-        </div>
-      </a>
+<body class="rp rp-home">
+  <header class="rp-topbar">
+    <a class="rp-brand" href="index.html" aria-label="Página inicial do RetroPlay">
+      <img src="assets/icone-controle.svg" alt="" width="30" height="30">
+      <span>Retro<b>Play</b></span>
+    </a>
 
-      <div class="header-tools">
-        <button class="utility-btn" id="favorites-top" type="button">★ Favoritos</button>
-        <a class="utility-btn account-button" id="account-button" href="login.html">👤 Entrar</a>
-        <button class="utility-btn" id="refresh-site" type="button">↻ Atualizar</button>
-        <span class="welcome">Bem-vindo ao RetroPlay!</span>
-      </div>
-    </header>
-
-    <nav class="main-nav" aria-label="Menu principal">
-      <a class="nav-tab active" href="index.html">HOME</a>
-      <a class="nav-tab" href="#biblioteca">JOGOS</a>
-      <a class="nav-tab" href="#consoles">CONSOLES</a>
-      <a class="nav-tab arena-nav" href="salas.html">SALAS ONLINE</a>
-      <button class="nav-tab memory-nav" id="clear-memory" type="button">LIMPAR MEMÓRIA</button>
+    <nav class="rp-nav" aria-label="Menu principal">
+      <a class="active" href="index.html" data-nav="home">Início</a>
+      <a href="#biblioteca" data-nav="games">Jogos</a>
+      <a href="salas.html">Salas online</a>
+      <a href="comunidade.html">Comunidade</a>
     </nav>
 
-    <main class="portal-grid">
-      <aside class="sidebar">
-        <section class="window">
-          <div class="window-title small-title">GAME VAULT</div>
-          <div id="vault-list" class="vault-list"></div>
-          <a href="#biblioteca" class="vault-more">
-            <img src="assets/icone-controle.svg" alt="">
-            <span>VER TODOS<br>OS JOGOS</span>
-            <b>▶</b>
-          </a>
-        </section>
+    <div class="rp-actions">
+      <label class="rp-search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="search-input" type="search" placeholder="Buscar jogo, gênero ou console" aria-label="Buscar jogos">
+      </label>
+      <button class="rp-icon-btn" id="favorites-top" type="button" aria-pressed="false" title="Favoritos">
+        <span aria-hidden="true">★</span><span class="rp-label">Favoritos</span>
+      </button>
+      <a class="rp-account" id="account-button" href="login.html">Entrar</a>
+      <details class="rp-menu">
+        <summary class="rp-icon-btn" aria-label="Mais opções" title="Mais opções">⋯</summary>
+        <div class="rp-menu-panel">
+          <button id="refresh-site" type="button">Atualizar página</button>
+          <button id="clear-memory" type="button">Limpar memória do jogo</button>
+        </div>
+      </details>
+    </div>
+  </header>
 
-        <section class="window retro-tip">
-          <div class="tip-title">★ DICA RETRÔ</div>
-          <p>Use os favoritos para guardar seus jogos preferidos. O navegador também mantém seus saves quando o emulador permite.</p>
-          <span class="pixel-mascot" aria-hidden="true">👾</span>
-        </section>
-      </aside>
-
-      <section class="main-column">
-        <section class="window featured-window">
-          <div class="window-title">
-            <span>🎮 CONSOLE CORNER</span>
-            <span>🎮</span>
-          </div>
-
-          <div class="featured-label">Jogo em destaque: <strong id="featured-name">Carregando...</strong></div>
-
-          <div class="featured-layout">
-            <div id="featured-art" class="featured-art console-corner-loading featured-cover-loading">
-              <img id="featured-banner" alt="Capa do jogo em destaque" decoding="async" fetchpriority="high" width="900" height="675">
-              <div class="console-placeholder">
-                <img src="assets/console-retro.svg" alt="Console retrô ilustrado">
-              </div>
-            </div>
-
-            <div class="feature-copy">
-              <h2 id="featured-title">RetroPlay</h2>
-              <ul id="featured-details">
-                <li>Catálogo organizado por console.</li>
-                <li>Jogos com links próprios para QR Code.</li>
-                <li>Player no navegador com tela cheia.</li>
-                <li>Painel que gera o cadastro do games.json.</li>
-              </ul>
-              <a id="featured-play" class="purple-button disabled" href="#">JOGAR AGORA ▶</a>
-            </div>
-          </div>
-        </section>
-
-        <section class="window" id="consoles">
-          <div class="window-title">
-            <span>🕹 CONSOLES</span>
-            <span id="console-total">0 SISTEMAS</span>
-          </div>
-          <div id="console-buttons" class="console-buttons"></div>
-        </section>
-
-        <section class="window library-window" id="biblioteca">
-          <div class="window-title">
-            <span>★ BIBLIOTECA DE JOGOS</span>
-            <span id="games-count">0 JOGOS</span>
-          </div>
-
-          <div class="library-tools">
-            <label class="search-field">
-              <span>⌕</span>
-              <input id="search-input" type="search" placeholder="Pesquisar por nome, gênero ou console">
-            </label>
-
-            <select id="sort-select" aria-label="Ordenação">
-              <option value="recentes">Mais recentes</option>
-              <option value="nome">Nome A–Z</option>
-              <option value="ano">Ano</option>
-            </select>
-          </div>
-
-          <div id="games-grid" class="games-grid"></div>
-
-          <div id="empty-state" class="empty-state hidden">
-            <span>👾</span>
-            <strong>Nenhum jogo encontrado</strong>
-            <p>Escolha outro console ou faça uma nova pesquisa.</p>
-          </div>
-        </section>
-      </section>
-    </main>
-
-    <section class="seo-intro" aria-labelledby="seo-title" style="max-width:1180px;margin:0 auto 18px;padding:18px 22px;border:1px solid rgba(255,255,255,.10);border-radius:14px;background:rgba(5,5,8,.72)">
-      <h1 id="seo-title" style="margin:0 0 8px;font-size:1.15rem">RetroPlay: jogos clássicos no navegador</h1>
-      <p style="margin:0;line-height:1.55;color:#d7d7df">Navegue por uma biblioteca retrô organizada por consoles como SNES, Game Boy, Game Boy Advance e Nintendo 64. Use a pesquisa, salve favoritos e abra cada jogo no player dedicado do RetroPlay.</p>
+  <main>
+    <section class="rp-hero" id="hero" aria-label="Jogo em destaque">
+      <img id="featured-banner" class="rp-hero-bg" alt="" decoding="async" fetchpriority="high">
+      <div class="rp-hero-content">
+        <span class="rp-pill">Em destaque</span>
+        <h2 id="featured-title">RetroPlay</h2>
+        <div id="featured-meta" class="rp-hero-meta">Jogos clássicos no navegador</div>
+        <p id="featured-desc" class="rp-hero-desc">Catálogo organizado por console, com player em tela cheia e saves na sua conta.</p>
+        <div class="rp-hero-actions">
+          <a id="featured-play" class="rp-btn rp-btn-primary disabled" href="#"><span aria-hidden="true">▶</span> Jogar agora</a>
+          <button id="featured-fav" class="rp-btn rp-btn-ghost" type="button"><span aria-hidden="true">★</span> <span id="featured-fav-label">Favoritar</span></button>
+        </div>
+      </div>
+      <img id="featured-cover" class="rp-hero-poster" alt="" decoding="async">
     </section>
 
-    <footer class="site-footer">
-      <span>♥ Feito para organizar uma coleção de jogos clássicos.</span>
-      <span>RetroPlay Performance 2.1</span>
-    </footer>
-  </div>
+    <section id="biblioteca" aria-label="Biblioteca de jogos">
+      <div id="console-buttons" class="rp-chips" role="group" aria-label="Filtrar por console"></div>
+
+      <div id="rows"></div>
+
+      <div id="grid-view" class="hidden">
+        <div class="rp-grid-head">
+          <div><h2 id="grid-title" style="display:inline">Todos os jogos</h2><span id="games-count" class="rp-count"></span></div>
+          <select id="sort-select" class="rp-select" aria-label="Ordenação">
+            <option value="recentes">Mais recentes</option>
+            <option value="nome">Nome A–Z</option>
+            <option value="ano">Ano</option>
+          </select>
+        </div>
+        <div id="games-grid" class="rp-grid"></div>
+        <div id="empty-state" class="rp-empty hidden">
+          <strong id="empty-title">Nenhum jogo encontrado</strong>
+          <p id="empty-text">Escolha outro console ou faça uma nova busca.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="rp-community featured-window" aria-label="Comunidade"></section>
+
+    <section class="rp-about" aria-labelledby="seo-title">
+      <h1 id="seo-title">RetroPlay: jogos clássicos no navegador</h1>
+      <p>Navegue por uma biblioteca retrô organizada por consoles como SNES, Game Boy, Game Boy Advance e Nintendo 64. Use a busca, salve favoritos e abra cada jogo no player dedicado do RetroPlay.</p>
+    </section>
+
+    <div class="rp-install"><span>RetroPlay na tela inicial</span></div>
+  </main>
+
+  <footer class="rp-footer">
+    <span>Feito para organizar uma coleção de jogos clássicos.</span>
+    <span>RetroPlay · Interface Streaming 1.0</span>
+  </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="js/supabase.js?v=auth-1-0"></script>
-  <script src="js/auth.js?v=auth-1-0"></script>
+  <script src="js/auth.js?v=streaming-1-0"></script>
   <script src="js/cloud.js?v=auth-1-0"></script>
-  <script src="js/app.js?v=auth-1-0"></script>
-  <script src="js/console-corner.js?v=performance-2-1"></script>
+  <script src="js/app.js?v=streaming-1-0"></script>
+  <script src="js/console-corner.js?v=streaming-1-0"></script>
 </body>
 </html>

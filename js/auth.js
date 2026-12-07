@@ -23,7 +23,7 @@
     const button = document.querySelector("#account-button");
     const welcome = document.querySelector(".welcome");
     if (button) {
-      button.textContent = currentUser ? `👤 ${displayName(currentUser)}` : "👤 Entrar";
+      button.textContent = currentUser ? displayName(currentUser) : "Entrar";
       button.classList.toggle("active", Boolean(currentUser));
       button.href = currentUser ? "conta.html" : "login.html";
     }

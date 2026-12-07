@@ -23,12 +23,7 @@
   selected.jpgUrl = new URL(selected.jpg, document.baseURI).href;
   window.RETROPLAY_THEME = selected;
 
-  const preload = document.createElement("link");
-  preload.rel = "preload";
-  preload.as = "image";
-  preload.href = selected.webpUrl;
-  preload.fetchPriority = "high";
-  document.head.appendChild(preload);
+  // A home em estilo streaming não usa mais o cenário de fundo, então ele não é pré-carregado.
 
   // ============================================================
   // RetroPlay - botão de instalação / navegador (teste do site)
@@ -217,7 +212,7 @@
     const button = document.createElement("button");
     button.id = "retroplay-browser-install-btn";
     button.type = "button";
-    button.innerHTML = "⬇ BAIXAR / INSTALAR NAVEGADOR RETROPLAY";
+    button.textContent = "Instalar o RetroPlay";
     button.addEventListener("click", handleInstall);
 
     const existingLabel = findExistingInstallLabel();

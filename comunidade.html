@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#050506">
+  <meta name="theme-color" content="#0b0b10">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -14,31 +14,28 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="css/style.css?v=auth-1-0">
   <link rel="stylesheet" href="css/comunidade.css?v=community-1-0">
+  <link rel="stylesheet" href="css/streaming.css?v=streaming-1-0">
 </head>
-<body class="community-page">
+<body class="rp community-page">
   <div class="page-shell community-shell">
-    <header class="site-header compact-header">
-      <a class="logo-area" href="index.html" aria-label="Página inicial do RetroPlay">
-        <img src="assets/controle-retro.svg" alt="" class="logo-controller">
-        <div>
-          <div class="logo-title">RETROPLAY</div>
-          <div class="logo-subtitle">COMUNIDADE DE JOGADORES</div>
-        </div>
+    <header class="rp-topbar">
+      <a class="rp-brand" href="index.html" aria-label="Página inicial do RetroPlay">
+        <img src="assets/icone-controle.svg" alt="" width="30" height="30">
+        <span>Retro<b>Play</b></span>
       </a>
-      <div class="header-tools">
-        <a class="utility-btn" href="index.html">← Voltar ao site</a>
-        <a class="utility-btn account-button" id="account-button" href="login.html">👤 Entrar</a>
-        <span class="welcome">Conectando à comunidade...</span>
+
+      <nav class="rp-nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="index.html#biblioteca">Jogos</a>
+        <a href="salas.html">Salas online</a>
+        <a class="active" href="comunidade.html">Comunidade</a>
+      </nav>
+
+      <div class="rp-actions">
+        <span class="welcome"></span>
+        <a class="rp-account" id="account-button" href="login.html">Entrar</a>
       </div>
     </header>
-
-    <nav class="main-nav community-nav" aria-label="Menu da comunidade">
-      <a class="nav-tab" href="index.html">HOME</a>
-      <a class="nav-tab" href="index.html#biblioteca">JOGOS</a>
-      <a class="nav-tab active" href="comunidade.html">COMUNIDADE</a>
-      <a class="nav-tab arena-nav" href="salas.html">SALAS ONLINE</a>
-      <a class="nav-tab" href="index.html#consoles">CONSOLES</a>
-    </nav>
 
     <main class="community-main">
       <aside class="community-sidebar">
@@ -151,7 +148,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="js/supabase.js?v=auth-1-0"></script>
-  <script src="js/auth.js?v=auth-1-0"></script>
+  <script src="js/auth.js?v=streaming-1-0"></script>
   <script src="js/comunidade.js?v=community-1-0"></script>
 </body>
 </html>

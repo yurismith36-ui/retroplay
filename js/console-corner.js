@@ -78,37 +78,23 @@
     return date.toLocaleDateString("pt-BR");
   }
 
-  function injectStyles() {
-    if (document.querySelector('link[data-community-preview="1"]')) return;
-    const link = document.createElement("link");
-    link.rel = "stylesheet";
-    link.href = "css/comunidade-preview.css?v=community-1-0";
-    link.dataset.communityPreview = "1";
-    document.head.append(link);
-  }
-
   function buildShell() {
     const windowElement = document.querySelector(".featured-window");
     if (!windowElement) return null;
     windowElement.classList.add("community-preview-window");
     windowElement.innerHTML = `
-      <div class="window-title">
-        <span>👾 COMUNIDADE RETROPLAY</span>
-        <span id="community-online-count">0 ONLINE</span>
+      <div class="rp-row-head">
+        <h2>O que os jogadores estão dizendo</h2>
+        <span id="community-online-count" class="rp-count">0 online</span>
       </div>
-      <div class="community-preview-intro">
-        <strong>O QUE OS JOGADORES ESTÃO DIZENDO</strong>
-        <span>Os 3 comentários mais recentes</span>
-      </div>
-      <div class="community-preview-body">
+      <div class="rp-community-body">
         <div id="community-preview-list" class="community-preview-list">
           <div class="community-preview-loading">Carregando a comunidade...</div>
         </div>
-        <aside class="community-preview-side">
-          <div class="community-preview-icon" aria-hidden="true">🕹️</div>
-          <h2>ENTRE NA CONVERSA</h2>
+        <aside class="rp-community-cta">
+          <h3>Entre na conversa</h3>
           <p>Leia opiniões por jogo, diga se gostou e converse sem carregar o emulador.</p>
-          <a class="purple-button community-enter-button" href="comunidade.html" data-open-community>ENTRAR NA COMUNIDADE ▶</a>
+          <a class="rp-btn rp-btn-accent" href="comunidade.html" data-open-community>Abrir comunidade</a>
         </aside>
       </div>`;
     return windowElement;
@@ -155,7 +141,7 @@
       dot?.setAttribute("aria-label", online ? "Online agora" : "Offline");
     });
     const count = document.querySelector("#community-online-count");
-    if (count) count.textContent = `${onlineUserIds.size} ONLINE`;
+    if (count) count.textContent = `${onlineUserIds.size} online`;
   }
 
   function syncPresence(channel) {
@@ -213,7 +199,7 @@
         event.preventDefault();
         const overlay = document.createElement("div");
         overlay.className = "community-page-loading";
-        overlay.textContent = "CARREGANDO COMUNIDADE...";
+        overlay.textContent = "Carregando a comunidade…";
         document.body.append(overlay);
         requestAnimationFrame(() => location.assign(link.href));
       });
@@ -221,7 +207,7 @@
   }
 
   async function initialize() {
-    injectStyles();
+    // Os estilos da prévia agora vêm de css/streaming.css.
     if (!buildShell()) return;
     bindNavigation();
     await loadPreview();

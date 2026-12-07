@@ -6,33 +6,35 @@
   <meta name="description" content="Crie salas online do RetroPlay para duelo e partidas SNES de até quatro jogadores.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://yurismith36-ui.github.io/retroplay/salas.html">
-  <meta name="theme-color" content="#2f1d43">
+  <meta name="theme-color" content="#0b0b10">
   <title>RetroPlay Arena 3.0 — Convites Diretos</title>
   <link rel="icon" href="assets/icone-controle.svg">
   <link rel="stylesheet" href="css/style.css?v=arena-2-0-2">
   <link rel="stylesheet" href="css/arena.css?v=arena-3-0-2">
+  <link rel="stylesheet" href="css/streaming.css?v=streaming-1-0">
 </head>
-<body>
+<body class="rp">
   <div class="page-shell">
-    <header class="site-header compact-header">
-      <a class="logo-area" href="index.html" aria-label="Página inicial do RetroPlay">
-        <img src="assets/controle-retro.svg" alt="" class="logo-controller">
-        <div><div class="logo-title">RETROPLAY</div><div class="logo-subtitle">JOGOS CLÁSSICOS, DIVERSÃO ETERNA</div></div>
+    <header class="rp-topbar">
+      <a class="rp-brand" href="index.html" aria-label="Página inicial do RetroPlay">
+        <img src="assets/icone-controle.svg" alt="" width="30" height="30">
+        <span>Retro<b>Play</b></span>
       </a>
-      <div class="header-tools">
-        <a id="account-button" class="utility-btn" href="login.html">👤 Entrar</a>
-        <button class="utility-btn" id="arena-refresh" type="button">↻ Atualizar</button>
+
+      <nav class="rp-nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="index.html#biblioteca">Jogos</a>
+        <a class="active" href="salas.html">Salas online</a>
+        <a href="comunidade.html">Comunidade</a>
+      </nav>
+
+      <div class="rp-actions">
         <span class="welcome">Bem-vindo à Arena!</span>
+        <button class="rp-icon-btn" id="arena-refresh" type="button">Atualizar</button>
+        <a class="rp-icon-btn" href="limpar.html">Limpar memória</a>
+        <a class="rp-account" id="account-button" href="login.html">Entrar</a>
       </div>
     </header>
-
-    <nav class="main-nav" aria-label="Menu principal">
-      <a class="nav-tab" href="index.html">HOME</a>
-      <a class="nav-tab" href="index.html#biblioteca">JOGOS</a>
-      <a class="nav-tab" href="comunidade.html">COMUNIDADE</a>
-      <a class="nav-tab active arena-nav" href="salas.html">SALAS ONLINE</a>
-      <a class="nav-tab memory-nav" href="limpar.html">LIMPAR MEMÓRIA</a>
-    </nav>
 
     <main class="arena-main arena-v2-main">
       <section id="arena-invite-entry" class="window arena-invite-entry arena-hidden" aria-live="polite">
@@ -130,7 +132,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="js/supabase.js?v=arena-3-0-2"></script>
-  <script src="js/auth.js?v=arena-3-0-2"></script>
+  <script src="js/auth.js?v=streaming-1-0"></script>
   <script src="js/arena-config.js?v=arena-3-0-2"></script>
   <script src="js/salas.js?v=arena-3-0-2"></script>
 </body>

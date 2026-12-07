@@ -1,25 +1,20 @@
-const CACHE_VERSION = "retroplay-browser-button-v2";
+const CACHE_VERSION = "retroplay-streaming-v1";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const IMAGE_CACHE = `${CACHE_VERSION}-images`;
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./css/style.css?v=auth-1-0",
-  "./js/boot.js?v=performance-2-1",
-  "./js/app.js?v=auth-1-0",
+  "./css/streaming.css?v=streaming-1-0",
+  "./js/boot.js?v=streaming-1-0",
+  "./js/app.js?v=streaming-1-0",
   "./login.html",
   "./conta.html",
   "./js/supabase.js?v=auth-1-0",
-  "./js/auth.js?v=auth-1-0",
+  "./js/auth.js?v=streaming-1-0",
   "./js/cloud.js?v=auth-1-0",
-  "./js/console-corner.js?v=performance-2-1",
+  "./js/console-corner.js?v=streaming-1-0",
   "./dados/games.json",
-  "./assets/icone-controle.svg",
-  "./assets/controle-retro.svg",
-  "./assets/console-retro.svg",
-  "./imagens/backgrounds/galaxia.webp",
-  "./imagens/backgrounds/locadora-moderna.webp",
-  "./imagens/backgrounds/locadora-vintage.webp"
+  "./assets/icone-controle.svg"
 ];
 
 self.addEventListener("install", event => {
