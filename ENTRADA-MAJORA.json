@@ -1,0 +1,19 @@
+{
+  "id": "n64-003",
+  "nome": "The Legend of Zelda: Majora's Mask",
+  "console": "Nintendo 64",
+  "ano": "2000",
+  "genero": "Ação / Aventura",
+  "desenvolvedora": "Nintendo EAD",
+  "descricao": "Link chega à terra de Termina e precisa impedir a queda da Lua em uma aventura marcada por um ciclo de três dias.",
+  "destaque": false,
+  "core": "n64",
+  "rom": "jogos/n64/jogo-003/rom/jogo.z64",
+  "capa": "jogos/n64/jogo-003/imagens/capa.webp",
+  "banner": "jogos/n64/jogo-003/imagens/banner.jpg",
+  "logo": "",
+  "ordem": 52,
+  "adicionadoEm": "2026-12-07",
+  "sha256": "efb1365b3ae362604514c0f9a1a2d11f5dc8688ba5be660a37debf5e3be43f2b",
+  "bytes": 33554432
+}

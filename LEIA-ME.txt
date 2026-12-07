@@ -1,31 +1,20 @@
-RETROPLAY — CORREÇÃO POKÉMON YELLOW / IPHONE / NFC 1.0
+RETROPLAY — MAJORA'S MASK (FORMATO ANTIGO)
 
-PROBLEMA ENCONTRADO
-O cadastro do Pokémon Yellow aponta para:
-  jogos/gbc/jogo-001/rom/Pokemon Special Pikachu Edition.gbc
+1) Extraia este ZIP.
+2) Envie a pasta "jogos" para a RAIZ do repositório RetroPlay no GitHub.
+   Ela deve criar/mesclar o caminho:
+   jogos/n64/jogo-003/rom/jogo.z64
+   jogos/n64/jogo-003/imagens/capa.webp
+   jogos/n64/jogo-003/imagens/banner.jpg
 
-Mas essa ROM não está nesse caminho no repositório atual.
-A ROM original enviada pelo usuário foi confirmada como POKEMON YELLOW,
-com 1.048.576 bytes e SHA-256:
-70ab6fe8431a45b5185c42937478168f24cb5d4a96e6390a5d64693b98b39702
+3) Abra o arquivo "ENTRADA-MAJORA.json".
+   Copie o objeto inteiro e acrescente-o como um novo item dentro da lista
+   de dados/games.json. Não substitua o arquivo games.json inteiro.
+   Se houver uma entrada antiga do Majora's Mask, substitua-a por esta,
+   para não deixar dois cadastros do mesmo jogo.
 
-CORREÇÃO
-Foi criado um caminho exclusivo para o Yellow, sem mexer no Crystal:
-  jogos/gbc/pokemon-yellow/rom/jogo.gbc
+4) Salve com Commit changes e aguarde a publicação do GitHub Pages.
 
-O ID continua sendo:
-  gbc-001
-
-Assim, a tag NFC do Yellow não precisa mudar se ela já usa:
-  player.html?id=gbc-001
-
-COMO INSTALAR
-1. Extraia este ZIP.
-2. Envie/substitua a pasta dados no repositório.
-3. Envie a pasta jogos/gbc/pokemon-yellow inteira.
-4. Faça o commit.
-5. Aguarde o GitHub Pages publicar.
-6. No iPhone, teste novamente a tag NFC do Yellow.
-
-IMPORTANTE
-Esta correção NÃO altera os arquivos do Pokémon Crystal.
+O catálogo atual do RetroPlay usa o identificador n64-003 para este novo jogo
+e o nome de console "Nintendo 64". Não envie a pasta "jogos" para dentro
+de outra pasta "jogos".

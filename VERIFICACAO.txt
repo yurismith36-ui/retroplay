@@ -1,14 +1,14 @@
-VERIFICACAO — RETROPLAY
+VERIFICAÇÃO DO ARQUIVO
 
-ID: zelda-majoras-mask-n64
-CONSOLE: N64
-CORE: n64
-ROM: jogos/n64/zelda-majoras-mask-n64/rom/zelda-majoras-mask.z64
-CAPA: jogos/n64/zelda-majoras-mask-n64/capa/zelda-majoras-mask.jpeg
-ROM_BYTES: 33554432
-ROM_SHA256: efb1365b3ae362604514c0f9a1a2d11f5dc8688ba5be660a37debf5e3be43f2b
-N64_MAGIC: 80371240
-INTERNAL_TITLE: ZELDA MAJORA'S MASK
-GAME_CODE: NZSE
-COVER_FORMAT: JPEG
-COVER_DIMENSIONS: 256x187
+Jogo: The Legend of Zelda: Majora's Mask
+Console: Nintendo 64
+ROM: jogo.z64
+Tamanho: 33,554,432 bytes (32 MiB)
+SHA-256: efb1365b3ae362604514c0f9a1a2d11f5dc8688ba5be660a37debf5e3be43f2b
+Cabeçalho N64: 80371240
+Capa original: 256 x 187
+Capa do site: WebP
+
+A ROM foi extraída e passou pela verificação estrutural do cabeçalho N64.
+Não foi executado um teste de partida dentro do EmulatorJS; portanto, não
+estou afirmando que a emulação foi testada.
