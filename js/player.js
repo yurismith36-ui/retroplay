@@ -33,6 +33,59 @@ function buildRomUrl(game) {
   return url.href;
 }
 
+// ROMs grandes (ex.: N64 de 32 MB) falham no iPhone quando baixadas de uma vez só.
+// Acima deste tamanho o player baixa em partes pequenas, com novas tentativas,
+// e entrega o arquivo pronto ao EmulatorJS.
+const CHUNKED_ROM_MIN_BYTES = 16 * 1024 * 1024;
+const ROM_CHUNK_BYTES = 4 * 1024 * 1024;
+const ROM_CHUNK_ATTEMPTS = 4;
+
+function showRomProgress(percent) {
+  statusBox.classList.remove("hidden");
+  statusBox.innerHTML = `
+    <div class="loading-pixel"></div>
+    <p>Baixando o jogo... ${percent}%</p>`;
+}
+
+async function fetchRomChunk(url, start, end) {
+  let lastError = null;
+  for (let attempt = 1; attempt <= ROM_CHUNK_ATTEMPTS; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        headers: { Range: `bytes=${start}-${end}` },
+        cache: "no-store"
+      });
+      if (response.status !== 206 && !response.ok) throw new Error(`Erro HTTP ${response.status}`);
+      return { partial: response.status === 206, data: await response.arrayBuffer() };
+    } catch (error) {
+      lastError = error;
+      await new Promise(resolve => window.setTimeout(resolve, 700 * attempt));
+    }
+  }
+  throw lastError;
+}
+
+async function downloadRomInChunks(game, url) {
+  const total = Number(game.bytes) || 0;
+  const fileName = String(game.rom || "jogo").split("/").pop().split("?")[0] || "jogo";
+  const parts = [];
+
+  showRomProgress(0);
+  for (let start = 0; start < total; start += ROM_CHUNK_BYTES) {
+    const end = Math.min(start + ROM_CHUNK_BYTES, total) - 1;
+    const chunk = await fetchRomChunk(url, start, end);
+
+    // Servidor que ignora "Range" devolve o arquivo inteiro de uma vez.
+    if (!chunk.partial) return new File([chunk.data], fileName, { type: "application/octet-stream" });
+    if (chunk.data.byteLength !== end - start + 1) throw new Error("Parte da ROM veio incompleta.");
+
+    parts.push(chunk.data);
+    showRomProgress(Math.round(((end + 1) / total) * 100));
+  }
+
+  return new File(parts, fileName, { type: "application/octet-stream" });
+}
+
 function numericGameId(text) {
   let hash = 0;
   for (let index = 0; index < text.length; index += 1) {
@@ -254,7 +307,16 @@ async function startPlayer() {
 
     window.EJS_player = "#game";
     window.EJS_core = game.core;
-    window.EJS_gameUrl = buildRomUrl(game);
+    let romSource = buildRomUrl(game);
+    if (Number(game.bytes) >= CHUNKED_ROM_MIN_BYTES) {
+      try {
+        romSource = await downloadRomInChunks(game, romSource);
+      } catch (error) {
+        // Se o download em partes falhar, o EmulatorJS tenta o download direto.
+        console.warn("Download em partes falhou; usando o download direto.", error);
+      }
+    }
+    window.EJS_gameUrl = romSource;
     window.EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
     // iPhone/Safari: quando o player é aberto diretamente por NFC, o iOS pode
     // bloquear a inicialização automática por falta de uma interação do usuário.
