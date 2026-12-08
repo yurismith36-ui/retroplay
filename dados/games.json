@@ -3637,12 +3637,14 @@
     "descricao": "",
     "destaque": false,
     "core": "n64",
-    "rom": "jogos/n64/jogo-004/rom/jogo.z64",
+    "rom": "jogos/n64/jogo-004/rom/Castlevania (USA) (Rev 2).z64",
     "capa": "jogos/n64/jogo-004/imagens/capa.png",
     "banner": "",
     "logo": "",
     "ordem": 185,
-    "adicionadoEm": "2026-12-07"
+    "adicionadoEm": "2026-12-07",
+    "bytes": 12582912,
+    "sha256": "0f53f12e85bcf5799c8c8e9e71957e20c434f8f5823ab95bd1f54c33c16e7b1c"
   },
   {
     "id": "n64-005",
@@ -3654,12 +3656,14 @@
     "descricao": "",
     "destaque": false,
     "core": "n64",
-    "rom": "jogos/n64/jogo-005/rom/jogo.z64",
+    "rom": "Castlevania - Legacy of Darkness (USA).z64",
     "capa": "jogos/n64/jogo-005/imagens/capa.png",
     "banner": "",
     "logo": "",
     "ordem": 186,
-    "adicionadoEm": "2026-12-07"
+    "adicionadoEm": "2026-12-07",
+    "bytes": 16777216,
+    "sha256": "89e15df6042defddc48c61f7408f99d06fffdb845e2422cf8b5ba8e73d4d70fb"
   },
   {
     "id": "n64-006",
@@ -3671,28 +3675,13 @@
     "descricao": "",
     "destaque": false,
     "core": "n64",
-    "rom": "jogos/n64/jogo-006/rom/jogo.z64",
+    "rom": "Star Wars - Shadows of the Empire (USA) (Rev 2).z64",
     "capa": "jogos/n64/jogo-006/imagens/capa.png",
     "banner": "",
     "logo": "",
     "ordem": 187,
-    "adicionadoEm": "2026-12-07"
-  },
-  {
-    "id": "n64-007",
-    "nome": "Jogo 007 (título a confirmar)",
-    "console": "Nintendo 64",
-    "ano": "",
-    "genero": "",
-    "desenvolvedora": "",
-    "descricao": "",
-    "destaque": false,
-    "core": "n64",
-    "rom": "jogos/n64/jogo-007/rom/jogo.z64",
-    "capa": "",
-    "banner": "",
-    "logo": "",
-    "ordem": 188,
-    "adicionadoEm": "2026-12-07"
+    "adicionadoEm": "2026-12-07",
+    "bytes": 12582912,
+    "sha256": "e7085e013123537f34e0edec8801318016da4dbac424172d6dc5f3b67d98642c"
   }
 ]
