@@ -3727,5 +3727,27 @@
     "homebrew": true,
     "origem": "",
     "licenca": "Jogo feito por mim"
+  },
+  {
+    "id": "snes-072",
+    "nome": "F zero",
+    "console": "SNES",
+    "ano": "",
+    "genero": "",
+    "desenvolvedora": "",
+    "descricao": "",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-72/rom/jogo.zip",
+    "capa": "jogos/snes/jogo-72/imagens/capa.png",
+    "banner": "jogos/snes/jogo-72/imagens/capa.png",
+    "logo": "",
+    "ordem": 190,
+    "adicionadoEm": "2026-12-14",
+    "sha256": "04c48f909f914b112e0b58ea894b7b944f853ebed9c41e92103cef781d2f5564",
+    "bytes": 290861,
+    "homebrew": true,
+    "origem": "",
+    "licenca": "Jogo feito por mim"
   }
 ]
