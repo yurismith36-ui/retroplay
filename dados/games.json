@@ -3686,11 +3686,11 @@
   },
   {
     "id": "snes-070",
-    "nome": "ap",
+    "nome": "Super Apocalux",
     "console": "SNES",
-    "ano": "2023",
-    "genero": "luta",
-    "desenvolvedora": "apocalux",
+    "ano": "2019",
+    "genero": "Plataforma",
+    "desenvolvedora": "DanielTheSilly",
     "descricao": "Correr sem cair num mundo devastado; ainda incompleto",
     "destaque": false,
     "core": "snes",
@@ -3703,7 +3703,7 @@
     "sha256": "4ce13503650c0cd867aab66e933babdd848bec6ac2778b6065e2a916dd6fb9c4",
     "bytes": 262144,
     "homebrew": true,
-    "origem": "",
-    "licenca": "Jogo feito por mim"
+    "origem": "https://github.com/DanielTheSilly/Super-Apocalux",
+    "licenca": "Homebrew com licença livre"
   }
 ]
