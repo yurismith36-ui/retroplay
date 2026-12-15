@@ -3705,5 +3705,27 @@
     "homebrew": true,
     "origem": "https://github.com/DanielTheSilly/Super-Apocalux",
     "licenca": "Homebrew com licença livre"
+  },
+  {
+    "id": "snes-071",
+    "nome": "Street Chaves 2   Boss Edition",
+    "console": "SNES",
+    "ano": "",
+    "genero": "",
+    "desenvolvedora": "",
+    "descricao": "",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-71/rom/jogo.smc",
+    "capa": "jogos/snes/jogo-71/imagens/capa.png",
+    "banner": "jogos/snes/jogo-71/imagens/capa.png",
+    "logo": "",
+    "ordem": 189,
+    "adicionadoEm": "2026-12-14",
+    "sha256": "029102b94d92420e87f3f23606f2d77b0caaebd4744b5f980dfc7bd1983799f4",
+    "bytes": 4194304,
+    "homebrew": true,
+    "origem": "",
+    "licenca": "Jogo feito por mim"
   }
 ]
