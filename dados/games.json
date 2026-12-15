@@ -3683,5 +3683,27 @@
     "adicionadoEm": "2026-12-07",
     "bytes": 12582912,
     "sha256": "e7085e013123537f34e0edec8801318016da4dbac424172d6dc5f3b67d98642c"
+  },
+  {
+    "id": "snes-070",
+    "nome": "ap",
+    "console": "SNES",
+    "ano": "2023",
+    "genero": "luta",
+    "desenvolvedora": "apocalux",
+    "descricao": "Correr sem cair num mundo devastado; ainda incompleto",
+    "destaque": false,
+    "core": "snes",
+    "rom": "jogos/snes/jogo-70/rom/jogo.smc",
+    "capa": "jogos/snes/jogo-70/imagens/capa.jpg",
+    "banner": "jogos/snes/jogo-70/imagens/capa.jpg",
+    "logo": "",
+    "ordem": 188,
+    "adicionadoEm": "2026-12-14",
+    "sha256": "4ce13503650c0cd867aab66e933babdd848bec6ac2778b6065e2a916dd6fb9c4",
+    "bytes": 262144,
+    "homebrew": true,
+    "origem": "",
+    "licenca": "Jogo feito por mim"
   }
 ]
